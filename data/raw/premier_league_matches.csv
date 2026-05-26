@@ -1,0 +1,1901 @@
+season,matchweek,home_team,away_team,home_goals,away_goals,home_shots,away_shots,home_sot,away_sot,home_poss,away_poss,is_derby,result
+1,1,Luton,Aston Villa,0,0,9,9,4,3,34.6,65.4,0,D
+1,1,Fulham,Chelsea,0,1,6,10,3,4,30.0,70.0,0,A
+1,1,Crystal Palace,West Ham,2,0,15,1,7,0,49.9,50.1,0,H
+1,1,Man City,Bournemouth,2,0,12,5,3,1,53.2,46.8,0,H
+1,1,Brentford,Nottm Forest,1,0,13,4,4,1,53.0,47.0,0,H
+1,1,Wolves,Man United,1,0,11,7,4,1,39.1,60.9,0,H
+1,1,Everton,Burnley,2,0,13,1,4,0,44.4,55.6,0,H
+1,1,Arsenal,Sheffield Utd,1,0,15,1,6,0,57.5,42.5,0,H
+1,1,Tottenham,Newcastle,1,1,11,11,5,3,31.4,68.6,0,D
+1,1,Liverpool,Brighton,0,0,10,8,4,2,36.7,63.3,0,D
+1,2,Burnley,Newcastle,0,0,3,9,1,4,30.0,70.0,0,D
+1,2,Crystal Palace,Liverpool,1,0,12,6,5,2,47.0,53.0,0,H
+1,2,Brighton,Aston Villa,2,0,14,9,4,3,44.6,55.4,0,H
+1,2,Luton,Chelsea,0,0,10,4,3,1,30.0,70.0,0,D
+1,2,Arsenal,Brentford,1,0,7,8,3,3,40.2,59.8,0,H
+1,2,West Ham,Man City,0,1,7,13,4,4,30.0,70.0,0,A
+1,2,Wolves,Fulham,1,0,21,10,12,4,38.1,61.9,0,H
+1,2,Nottm Forest,Man United,0,0,8,5,4,2,30.0,70.0,0,D
+1,2,Bournemouth,Sheffield Utd,2,0,6,10,1,2,38.2,61.8,0,H
+1,2,Tottenham,Everton,1,1,10,11,3,2,36.0,64.0,0,D
+1,3,Fulham,Burnley,2,0,11,1,6,0,30.0,70.0,0,H
+1,3,Arsenal,Wolves,0,0,13,14,5,4,47.5,52.5,0,D
+1,3,Brighton,Man City,2,0,15,8,6,3,41.0,59.0,0,H
+1,3,Sheffield Utd,Man United,1,2,11,11,5,4,30.0,70.0,0,A
+1,3,Chelsea,Luton,3,0,23,6,13,1,45.9,54.1,0,H
+1,3,Everton,Tottenham,0,0,8,7,3,2,54.9,45.1,0,D
+1,3,Bournemouth,Aston Villa,1,0,7,1,2,0,51.2,48.8,0,H
+1,3,Brentford,Liverpool,2,0,15,8,6,2,48.5,51.5,0,H
+1,3,Crystal Palace,West Ham,2,0,11,5,4,1,55.1,44.9,0,H
+1,3,Nottm Forest,Newcastle,0,0,16,9,4,3,30.0,70.0,0,D
+1,4,Sheffield Utd,Burnley,0,0,8,7,4,2,30.0,70.0,0,D
+1,4,West Ham,Brighton,0,0,3,11,1,4,30.0,70.0,0,D
+1,4,Newcastle,Man City,0,0,12,7,4,2,60.2,39.8,0,D
+1,4,Brentford,Chelsea,0,0,14,9,4,4,45.0,55.0,0,D
+1,4,Everton,Nottm Forest,2,0,10,9,4,4,49.4,50.6,0,H
+1,4,Fulham,Liverpool,0,0,9,4,4,1,30.0,70.0,0,D
+1,4,Bournemouth,Aston Villa,0,0,16,7,7,2,38.0,62.0,0,D
+1,4,Wolves,Man United,2,0,13,15,5,6,49.0,51.0,0,H
+1,4,Tottenham,Crystal Palace,1,0,14,11,4,3,41.0,59.0,0,H
+1,4,Arsenal,Luton,0,0,16,10,7,2,30.0,70.0,0,D
+1,5,Aston Villa,Man United,0,0,15,6,6,2,43.6,56.4,0,D
+1,5,Newcastle,Bournemouth,0,0,15,3,5,1,56.2,43.8,0,D
+1,5,Tottenham,Sheffield Utd,0,0,5,3,1,1,42.8,57.2,0,D
+1,5,Chelsea,Fulham,3,0,16,2,8,0,47.8,52.2,0,H
+1,5,West Ham,Luton,1,1,4,4,1,1,30.0,70.0,0,D
+1,5,Crystal Palace,Brentford,0,1,17,9,9,3,37.7,62.3,0,A
+1,5,Arsenal,Nottm Forest,0,0,13,9,7,2,59.0,41.0,0,D
+1,5,Man City,Wolves,1,0,6,8,3,2,47.8,52.2,0,H
+1,5,Liverpool,Burnley,0,0,5,5,2,2,30.0,70.0,0,D
+1,5,Everton,Brighton,2,0,11,10,5,2,43.0,57.0,0,H
+1,6,Newcastle,Nottm Forest,1,0,14,5,8,2,36.1,63.9,0,H
+1,6,Bournemouth,West Ham,2,0,14,3,6,1,49.3,50.7,0,H
+1,6,Man United,Chelsea,0,0,6,2,3,0,30.0,70.0,0,D
+1,6,Sheffield Utd,Man City,1,1,16,11,8,4,31.0,69.0,0,D
+1,6,Aston Villa,Burnley,0,0,15,4,8,1,31.7,68.3,0,D
+1,6,Tottenham,Luton,0,0,10,1,3,0,30.6,69.4,0,D
+1,6,Brighton,Wolves,1,0,14,10,4,4,43.3,56.7,0,H
+1,6,Everton,Brentford,0,0,12,10,4,3,40.3,59.7,0,D
+1,6,Fulham,Liverpool,0,0,9,8,3,3,30.0,70.0,0,D
+1,6,Crystal Palace,Arsenal,2,1,11,4,3,1,58.4,41.6,0,H
+1,7,Man United,Burnley,2,0,14,1,4,0,32.3,67.7,0,H
+1,7,Newcastle,Crystal Palace,2,0,18,8,6,3,39.1,60.9,0,H
+1,7,Bournemouth,Everton,0,0,11,8,5,2,35.6,64.4,0,D
+1,7,Wolves,Tottenham,1,1,14,11,5,4,40.8,59.2,0,D
+1,7,Luton,Chelsea,0,0,8,11,2,4,32.5,67.5,0,D
+1,7,Fulham,Liverpool,0,0,1,3,0,1,30.0,70.0,0,D
+1,7,Man City,Nottm Forest,1,0,16,1,8,0,44.3,55.7,0,H
+1,7,Sheffield Utd,West Ham,1,1,5,8,2,3,30.0,70.0,0,D
+1,7,Aston Villa,Brighton,0,1,8,7,2,2,35.3,64.7,0,A
+1,7,Arsenal,Brentford,1,0,9,9,5,2,52.1,47.9,0,H
+1,8,Everton,Chelsea,0,0,14,14,6,3,34.8,65.2,0,D
+1,8,Bournemouth,Sheffield Utd,0,0,8,1,3,0,43.5,56.5,0,D
+1,8,Arsenal,Luton,3,0,9,5,4,1,49.1,50.9,0,H
+1,8,Aston Villa,Liverpool,2,0,15,1,5,0,34.2,65.8,0,H
+1,8,Tottenham,Brighton,1,0,10,7,5,2,49.4,50.6,0,H
+1,8,Fulham,Burnley,1,1,7,7,3,2,30.0,70.0,0,D
+1,8,Newcastle,Nottm Forest,0,0,14,8,5,2,57.8,42.2,0,D
+1,8,Man City,Man United,2,0,11,11,3,5,50.4,49.6,1,H
+1,8,Brentford,West Ham,1,0,14,2,7,0,46.7,53.3,0,H
+1,8,Wolves,Crystal Palace,1,1,12,11,5,5,46.2,53.8,0,D
+1,9,Man City,Tottenham,1,0,12,8,3,2,62.3,37.7,0,H
+1,9,Brentford,Newcastle,1,0,12,8,6,3,52.4,47.6,0,H
+1,9,Burnley,Luton,0,0,10,5,4,2,30.0,70.0,0,D
+1,9,Aston Villa,Everton,1,1,5,11,2,4,30.0,70.0,0,D
+1,9,Arsenal,Nottm Forest,1,0,11,5,4,1,56.6,43.4,0,H
+1,9,Bournemouth,Sheffield Utd,1,1,10,8,3,2,33.3,66.7,0,D
+1,9,Fulham,West Ham,0,0,2,3,0,1,41.1,58.9,0,D
+1,9,Wolves,Man United,1,0,13,8,4,3,52.9,47.1,0,H
+1,9,Liverpool,Brighton,0,0,13,11,6,5,42.5,57.5,0,D
+1,9,Chelsea,Crystal Palace,0,0,14,7,5,2,64.5,35.5,0,D
+1,10,Nottm Forest,Man United,1,0,7,1,3,0,30.0,70.0,0,H
+1,10,Liverpool,Burnley,1,0,12,8,4,2,30.0,70.0,0,H
+1,10,Arsenal,West Ham,2,0,14,7,4,2,51.2,48.8,0,H
+1,10,Crystal Palace,Chelsea,0,0,12,9,6,3,39.8,60.2,0,D
+1,10,Fulham,Tottenham,0,0,11,7,5,3,30.0,70.0,0,D
+1,10,Newcastle,Man City,2,0,16,10,5,4,50.7,49.3,0,H
+1,10,Brentford,Everton,1,0,21,14,7,5,60.0,40.0,0,H
+1,10,Sheffield Utd,Brighton,0,0,3,3,0,1,30.0,70.0,0,D
+1,10,Luton,Aston Villa,0,0,5,1,1,0,30.5,69.5,0,D
+1,10,Wolves,Bournemouth,2,0,15,10,8,2,40.5,59.5,0,H
+1,11,Liverpool,Man City,0,0,12,4,5,1,30.0,70.0,0,D
+1,11,Aston Villa,Man United,0,1,8,9,3,2,30.3,69.7,0,A
+1,11,Sheffield Utd,Wolves,0,1,11,13,4,6,30.0,70.0,0,A
+1,11,Chelsea,Tottenham,1,0,9,1,3,0,55.8,44.2,1,H
+1,11,West Ham,Crystal Palace,0,0,1,2,0,0,30.0,70.0,0,D
+1,11,Luton,Brighton,0,0,9,5,5,2,39.4,60.6,0,D
+1,11,Everton,Arsenal,0,0,9,13,2,4,36.4,63.6,0,D
+1,11,Newcastle,Fulham,0,0,19,3,6,0,53.4,46.6,0,D
+1,11,Bournemouth,Burnley,1,0,9,4,5,1,35.2,64.8,0,H
+1,11,Brentford,Nottm Forest,3,0,13,9,7,2,53.5,46.5,0,H
+1,12,Liverpool,Sheffield Utd,0,1,10,9,5,4,36.7,63.3,0,A
+1,12,Bournemouth,Luton,0,0,12,9,5,3,39.7,60.3,0,D
+1,12,Everton,Wolves,1,0,7,13,2,3,33.7,66.3,0,H
+1,12,Brentford,Arsenal,0,1,17,9,5,2,54.4,45.6,0,A
+1,12,Brighton,Newcastle,0,2,8,14,3,3,59.0,41.0,0,A
+1,12,Tottenham,Aston Villa,1,0,17,8,8,2,44.3,55.7,0,H
+1,12,Fulham,Nottm Forest,0,0,8,7,3,3,30.0,70.0,0,D
+1,12,West Ham,Man United,1,0,8,13,3,6,30.0,70.0,0,H
+1,12,Crystal Palace,Burnley,2,0,19,4,7,1,52.5,47.5,0,H
+1,12,Man City,Chelsea,1,0,9,4,4,1,60.1,39.9,0,H
+1,13,Wolves,Man United,0,0,15,7,5,2,40.9,59.1,0,D
+1,13,West Ham,Burnley,1,0,3,1,1,0,30.0,70.0,0,H
+1,13,Sheffield Utd,Brighton,0,0,10,7,4,2,30.0,70.0,0,D
+1,13,Crystal Palace,Liverpool,0,0,11,8,5,2,54.2,45.8,0,D
+1,13,Bournemouth,Newcastle,1,0,8,11,2,4,30.0,70.0,0,H
+1,13,Brentford,Arsenal,1,0,16,10,6,3,53.4,46.6,0,H
+1,13,Chelsea,Man City,1,0,14,5,4,2,53.0,47.0,0,H
+1,13,Fulham,Nottm Forest,0,0,1,7,0,2,30.0,70.0,0,D
+1,13,Tottenham,Aston Villa,0,0,13,1,4,0,36.8,63.2,0,D
+1,13,Luton,Everton,0,1,7,6,3,2,30.0,70.0,0,A
+1,14,Burnley,Sheffield Utd,0,0,3,5,1,2,30.0,70.0,0,D
+1,14,West Ham,Fulham,1,0,7,1,2,0,30.0,70.0,0,H
+1,14,Man United,Aston Villa,1,0,4,7,2,2,31.0,69.0,0,H
+1,14,Newcastle,Bournemouth,1,0,18,3,9,1,57.1,42.9,0,H
+1,14,Luton,Brighton,1,0,12,7,7,2,30.1,69.9,0,H
+1,14,Everton,Wolves,1,1,15,10,8,4,49.9,50.1,0,D
+1,14,Liverpool,Tottenham,0,0,4,1,1,0,30.0,70.0,0,D
+1,14,Chelsea,Brentford,2,0,12,4,6,1,45.3,54.7,0,H
+1,14,Nottm Forest,Arsenal,1,0,9,8,4,3,46.9,53.1,0,H
+1,14,Crystal Palace,Man City,0,0,14,10,8,4,41.7,58.3,0,D
+1,15,Aston Villa,Brighton,0,0,7,6,2,2,30.0,70.0,0,D
+1,15,Crystal Palace,Man City,0,1,12,6,4,2,53.5,46.5,0,A
+1,15,Fulham,Luton,0,0,5,6,1,2,30.0,70.0,0,D
+1,15,Chelsea,Nottm Forest,0,0,9,12,4,5,44.6,55.4,0,D
+1,15,Bournemouth,Newcastle,0,0,9,9,3,4,30.0,70.0,0,D
+1,15,Man United,Tottenham,1,0,7,7,3,2,37.3,62.7,0,H
+1,15,Arsenal,Sheffield Utd,1,0,6,6,2,2,53.0,47.0,0,H
+1,15,West Ham,Brentford,0,0,3,8,1,3,30.0,70.0,0,D
+1,15,Liverpool,Everton,1,1,16,8,9,3,34.2,65.8,1,D
+1,15,Burnley,Wolves,0,0,7,7,2,1,30.0,70.0,0,D
+1,16,Fulham,Wolves,0,0,9,4,2,1,30.0,70.0,0,D
+1,16,Brighton,Luton,1,0,11,3,5,1,30.5,69.5,0,H
+1,16,Brentford,Man United,2,1,14,11,6,4,42.1,57.9,0,H
+1,16,Burnley,Nottm Forest,0,0,1,3,0,1,30.0,70.0,0,D
+1,16,Bournemouth,Arsenal,1,0,12,3,3,1,37.5,62.5,0,H
+1,16,West Ham,Liverpool,0,1,1,3,0,0,30.0,70.0,0,A
+1,16,Sheffield Utd,Aston Villa,0,0,3,4,1,1,30.0,70.0,0,D
+1,16,Man City,Everton,2,0,10,5,4,2,52.8,47.2,0,H
+1,16,Crystal Palace,Chelsea,0,0,8,12,4,3,33.4,66.6,0,D
+1,16,Tottenham,Newcastle,0,0,7,10,3,2,36.2,63.8,0,D
+1,17,Brighton,Arsenal,0,0,12,9,4,3,33.8,66.2,0,D
+1,17,Aston Villa,Tottenham,0,0,11,7,6,3,30.2,69.8,0,D
+1,17,Brentford,Liverpool,2,0,9,10,3,3,62.0,38.0,0,H
+1,17,Crystal Palace,Bournemouth,1,0,16,9,7,4,46.7,53.3,0,H
+1,17,Wolves,Nottm Forest,0,0,12,8,4,2,45.6,54.4,0,D
+1,17,Luton,Newcastle,0,1,12,12,6,4,30.0,70.0,0,A
+1,17,Chelsea,West Ham,0,0,10,8,3,3,54.4,45.6,0,D
+1,17,Man United,Man City,0,0,18,9,8,3,40.1,59.9,1,D
+1,17,Burnley,Fulham,0,0,1,3,0,0,30.0,70.0,0,D
+1,17,Sheffield Utd,Everton,0,1,3,9,1,4,30.0,70.0,0,A
+1,18,Man United,Sheffield Utd,2,0,13,9,7,2,42.8,57.2,0,H
+1,18,Tottenham,Arsenal,1,0,12,9,6,3,41.7,58.3,1,H
+1,18,Man City,Crystal Palace,1,1,13,8,7,2,68.5,31.5,0,D
+1,18,Everton,Liverpool,1,0,13,10,4,4,65.7,34.3,1,H
+1,18,Chelsea,Bournemouth,2,0,17,6,8,1,46.5,53.5,0,H
+1,18,Fulham,Newcastle,0,0,5,7,2,2,30.5,69.5,0,D
+1,18,Wolves,Burnley,0,0,13,2,5,0,39.8,60.2,0,D
+1,18,Aston Villa,Brentford,1,0,16,10,5,4,30.0,70.0,0,H
+1,18,Brighton,Nottm Forest,1,0,9,3,3,1,30.4,69.6,0,H
+1,18,West Ham,Luton,0,0,5,7,2,2,30.0,70.0,0,D
+1,19,Everton,Newcastle,1,0,13,15,6,5,39.2,60.8,0,H
+1,19,Liverpool,Fulham,0,0,4,5,2,2,30.0,70.0,0,D
+1,19,Bournemouth,Luton,1,0,17,3,8,1,30.0,70.0,0,H
+1,19,Chelsea,Tottenham,2,0,10,2,4,0,57.4,42.6,1,H
+1,19,West Ham,Nottm Forest,0,1,3,9,0,2,30.0,70.0,0,A
+1,19,Wolves,Sheffield Utd,2,0,14,8,5,3,53.2,46.8,0,H
+1,19,Man City,Crystal Palace,2,1,18,13,5,6,46.9,53.1,0,H
+1,19,Brentford,Arsenal,0,0,14,6,6,2,58.6,41.4,0,D
+1,19,Brighton,Burnley,1,0,14,4,5,1,41.5,58.5,0,H
+1,19,Aston Villa,Man United,0,1,3,14,1,5,30.0,70.0,0,A
+1,20,Bournemouth,Wolves,1,0,11,8,5,2,41.9,58.1,0,H
+1,20,Aston Villa,Nottm Forest,0,0,11,15,3,4,30.7,69.3,0,D
+1,20,Liverpool,Brentford,0,2,6,3,1,1,34.1,65.9,0,A
+1,20,Chelsea,Newcastle,1,0,13,3,6,1,53.7,46.3,0,H
+1,20,Man United,Sheffield Utd,0,0,6,5,2,1,38.2,61.8,0,D
+1,20,Crystal Palace,Arsenal,0,0,14,2,7,0,56.8,43.2,0,D
+1,20,Man City,Brighton,0,0,13,1,6,0,63.0,37.0,0,D
+1,20,Luton,Tottenham,0,0,13,2,5,0,31.5,68.5,0,D
+1,20,West Ham,Burnley,1,0,5,3,2,0,30.0,70.0,0,H
+1,20,Fulham,Everton,1,0,10,9,5,3,30.0,70.0,0,H
+1,21,Wolves,Fulham,2,0,12,4,5,1,53.7,46.3,0,H
+1,21,Man United,Everton,0,1,11,12,4,4,41.3,58.7,0,A
+1,21,Newcastle,Liverpool,2,1,15,1,5,0,52.0,48.0,0,H
+1,21,Luton,Tottenham,1,1,10,11,4,2,42.7,57.3,0,D
+1,21,Arsenal,Bournemouth,1,1,15,3,7,1,44.8,55.2,0,D
+1,21,Brentford,Man City,0,1,9,16,3,7,50.6,49.4,0,A
+1,21,Burnley,Aston Villa,0,1,6,9,3,3,30.0,70.0,0,A
+1,21,Nottm Forest,West Ham,1,0,8,1,3,0,30.9,69.1,0,H
+1,21,Crystal Palace,Chelsea,0,0,12,16,6,6,47.2,52.8,0,D
+1,21,Brighton,Sheffield Utd,1,0,14,1,6,0,36.6,63.4,0,H
+1,22,Luton,Tottenham,0,1,14,2,4,0,40.7,59.3,0,A
+1,22,Wolves,Brentford,0,0,16,5,7,2,44.1,55.9,0,D
+1,22,West Ham,Chelsea,0,0,9,5,4,2,30.0,70.0,0,D
+1,22,Newcastle,Fulham,0,0,13,1,5,0,56.2,43.8,0,D
+1,22,Burnley,Nottm Forest,0,0,8,2,4,0,30.0,70.0,0,D
+1,22,Man City,Liverpool,1,0,22,3,9,1,54.1,45.9,0,H
+1,22,Crystal Palace,Man United,0,0,7,6,2,2,43.9,56.1,0,D
+1,22,Aston Villa,Everton,0,0,9,8,4,3,30.0,70.0,0,D
+1,22,Arsenal,Bournemouth,0,0,14,4,4,1,32.9,67.1,0,D
+1,22,Sheffield Utd,Brighton,1,1,6,6,2,2,31.2,68.8,0,D
+1,23,Tottenham,Brighton,1,0,11,12,4,5,33.8,66.2,0,H
+1,23,Fulham,Arsenal,0,0,1,12,0,4,30.0,70.0,0,D
+1,23,Bournemouth,Chelsea,0,0,7,4,2,1,48.1,51.9,0,D
+1,23,Man United,Nottm Forest,0,0,11,9,4,4,43.6,56.4,0,D
+1,23,Brentford,Newcastle,1,1,14,8,7,2,55.3,44.7,0,D
+1,23,Everton,West Ham,1,0,23,6,12,2,39.7,60.3,0,H
+1,23,Aston Villa,Man City,1,0,12,8,5,3,43.8,56.2,0,H
+1,23,Sheffield Utd,Crystal Palace,0,1,6,9,1,3,32.0,68.0,0,A
+1,23,Burnley,Luton,1,0,8,1,2,0,30.0,70.0,0,H
+1,23,Wolves,Liverpool,2,0,15,1,4,0,41.1,58.9,0,H
+1,24,Crystal Palace,Aston Villa,1,0,16,8,7,3,41.8,58.2,0,H
+1,24,Burnley,Liverpool,1,1,5,5,2,1,30.0,70.0,0,D
+1,24,Tottenham,Man City,0,3,7,4,2,1,38.3,61.7,0,A
+1,24,Fulham,West Ham,0,0,1,1,0,0,30.0,70.0,0,D
+1,24,Newcastle,Man United,1,0,16,9,9,3,42.5,57.5,0,H
+1,24,Chelsea,Luton,0,0,16,3,6,0,44.2,55.8,0,D
+1,24,Bournemouth,Everton,2,0,10,9,5,3,40.8,59.2,0,H
+1,24,Arsenal,Wolves,1,0,11,7,3,2,41.8,58.2,0,H
+1,24,Brentford,Nottm Forest,0,0,10,10,3,4,44.3,55.7,0,D
+1,24,Brighton,Sheffield Utd,0,0,10,1,3,0,44.9,55.1,0,D
+1,25,Sheffield Utd,Crystal Palace,0,0,9,6,3,1,35.1,64.9,0,D
+1,25,Everton,Luton,1,0,10,9,4,3,37.4,62.6,0,H
+1,25,Tottenham,Bournemouth,0,1,8,8,3,2,47.8,52.2,0,A
+1,25,Chelsea,Aston Villa,2,1,16,16,6,5,45.6,54.4,0,H
+1,25,Newcastle,Fulham,2,1,14,4,5,1,55.6,44.4,0,H
+1,25,Burnley,Liverpool,0,0,8,5,3,1,30.0,70.0,0,D
+1,25,Arsenal,Brighton,0,0,9,8,3,3,48.2,51.8,0,D
+1,25,Nottm Forest,Man United,1,1,10,8,5,3,42.4,57.6,0,D
+1,25,Wolves,Man City,0,0,15,11,6,3,41.8,58.2,0,D
+1,25,West Ham,Brentford,0,0,1,8,0,3,36.3,63.7,0,D
+1,26,Arsenal,Aston Villa,2,0,8,7,2,3,51.5,48.5,0,H
+1,26,Newcastle,Liverpool,2,0,14,2,4,0,57.5,42.5,0,H
+1,26,Sheffield Utd,Man City,0,2,9,13,4,6,30.0,70.0,0,A
+1,26,Luton,West Ham,1,0,7,4,2,1,30.0,70.0,0,H
+1,26,Bournemouth,Brentford,0,0,10,9,5,4,43.4,56.6,0,D
+1,26,Crystal Palace,Tottenham,1,0,18,9,9,3,44.5,55.5,0,H
+1,26,Chelsea,Man United,2,0,21,12,7,5,47.7,52.3,0,H
+1,26,Nottm Forest,Everton,2,0,6,6,2,2,37.5,62.5,0,H
+1,26,Brighton,Wolves,0,0,10,11,4,4,43.6,56.4,0,D
+1,26,Burnley,Fulham,1,0,4,1,1,0,30.0,70.0,0,H
+1,27,Brighton,Bournemouth,1,1,16,6,4,1,50.5,49.5,0,D
+1,27,Aston Villa,Liverpool,0,1,10,2,4,0,40.4,59.6,0,A
+1,27,Brentford,Wolves,2,0,14,9,8,3,53.9,46.1,0,H
+1,27,West Ham,Sheffield Utd,0,0,4,7,1,1,30.0,70.0,0,D
+1,27,Luton,Chelsea,1,0,8,4,4,1,38.8,61.2,0,H
+1,27,Fulham,Tottenham,0,0,11,2,5,0,30.0,70.0,0,D
+1,27,Nottm Forest,Burnley,0,0,9,4,4,1,32.3,67.7,0,D
+1,27,Man United,Crystal Palace,0,0,10,10,5,4,50.4,49.6,0,D
+1,27,Man City,Arsenal,0,0,13,11,5,5,48.1,51.9,0,D
+1,27,Newcastle,Everton,1,0,21,12,8,5,51.8,48.2,0,H
+1,28,Brentford,Sheffield Utd,1,0,12,4,6,1,49.7,50.3,0,H
+1,28,Newcastle,Arsenal,1,0,15,2,7,0,53.5,46.5,0,H
+1,28,Wolves,Man United,2,0,19,6,10,2,54.1,45.9,0,H
+1,28,Aston Villa,Luton,0,0,8,5,3,1,30.0,70.0,0,D
+1,28,Burnley,Man City,0,0,6,3,3,1,30.0,70.0,0,D
+1,28,Brighton,West Ham,1,0,12,10,6,2,46.3,53.7,0,H
+1,28,Fulham,Tottenham,0,0,3,3,1,1,30.0,70.0,0,D
+1,28,Liverpool,Bournemouth,1,0,12,1,5,0,45.5,54.5,0,H
+1,28,Nottm Forest,Everton,1,0,7,9,2,4,34.5,65.5,0,H
+1,28,Crystal Palace,Chelsea,0,2,17,11,6,5,51.4,48.6,0,A
+1,29,Brighton,Man City,0,0,15,8,4,2,48.3,51.7,0,D
+1,29,Bournemouth,Luton,2,0,15,9,8,2,31.6,68.4,0,H
+1,29,Man United,Sheffield Utd,0,0,11,1,5,0,45.1,54.9,0,D
+1,29,Burnley,Wolves,0,1,1,12,0,5,30.0,70.0,0,A
+1,29,West Ham,Liverpool,0,0,4,6,1,2,30.0,70.0,0,D
+1,29,Newcastle,Tottenham,1,1,18,5,7,1,46.9,53.1,0,D
+1,29,Aston Villa,Crystal Palace,0,0,13,10,5,3,33.0,67.0,0,D
+1,29,Everton,Arsenal,0,0,10,14,4,4,36.0,64.0,0,D
+1,29,Chelsea,Fulham,2,0,11,9,4,3,48.4,51.6,0,H
+1,29,Nottm Forest,Brentford,0,0,15,13,7,4,30.0,70.0,0,D
+1,30,Brentford,Sheffield Utd,2,0,20,7,8,3,45.3,54.7,0,H
+1,30,Crystal Palace,Man City,0,1,15,10,6,3,60.0,40.0,0,A
+1,30,Bournemouth,Man United,0,1,15,9,4,3,37.8,62.2,0,A
+1,30,Chelsea,Wolves,3,0,19,6,5,2,64.3,35.7,0,H
+1,30,Fulham,Nottm Forest,0,0,2,8,1,2,30.0,70.0,0,D
+1,30,Newcastle,Everton,2,0,19,9,10,4,52.6,47.4,0,H
+1,30,Liverpool,Brighton,0,0,10,14,5,6,30.0,70.0,0,D
+1,30,Tottenham,West Ham,0,0,13,7,4,3,39.6,60.4,0,D
+1,30,Aston Villa,Luton,0,1,8,7,4,2,30.4,69.6,0,A
+1,30,Burnley,Arsenal,0,0,6,9,3,2,30.0,70.0,0,D
+1,31,Man City,Bournemouth,0,0,24,7,8,2,44.7,55.3,0,D
+1,31,Luton,Arsenal,0,1,5,8,2,3,30.0,70.0,0,A
+1,31,Brighton,Brentford,0,0,15,11,5,4,43.7,56.3,0,D
+1,31,Crystal Palace,Nottm Forest,2,0,16,8,6,2,50.7,49.3,0,H
+1,31,Burnley,Fulham,0,1,9,2,3,0,30.0,70.0,0,A
+1,31,Aston Villa,West Ham,2,0,15,7,8,2,38.7,61.3,0,H
+1,31,Sheffield Utd,Newcastle,0,0,5,10,1,3,30.0,70.0,0,D
+1,31,Chelsea,Man United,2,0,14,10,7,3,47.5,52.5,0,H
+1,31,Liverpool,Tottenham,1,0,5,12,1,5,31.5,68.5,0,H
+1,31,Wolves,Everton,2,0,16,7,9,1,36.7,63.3,0,H
+1,32,Tottenham,Crystal Palace,0,0,14,7,7,2,48.8,51.2,0,D
+1,32,Man United,Brentford,0,0,10,13,4,4,33.4,66.6,0,D
+1,32,Arsenal,Sheffield Utd,2,0,13,7,7,2,36.6,63.4,0,H
+1,32,Burnley,Chelsea,0,1,13,13,4,3,30.0,70.0,0,A
+1,32,Bournemouth,Luton,0,0,7,6,4,2,32.5,67.5,0,D
+1,32,Everton,Brighton,3,0,18,5,9,1,38.3,61.7,0,H
+1,32,Liverpool,West Ham,0,0,5,8,1,2,30.0,70.0,0,D
+1,32,Newcastle,Nottm Forest,0,0,9,1,2,0,37.0,63.0,0,D
+1,32,Man City,Fulham,1,0,7,6,2,2,41.0,59.0,0,H
+1,32,Aston Villa,Wolves,2,0,3,1,1,0,30.0,70.0,0,H
+1,33,Brentford,Aston Villa,2,0,13,8,7,3,59.9,40.1,0,H
+1,33,Nottm Forest,Bournemouth,1,0,13,1,6,0,30.0,70.0,0,H
+1,33,Sheffield Utd,Man United,0,0,15,5,6,2,34.6,65.4,0,D
+1,33,Burnley,Newcastle,0,0,5,5,1,2,30.0,70.0,0,D
+1,33,Arsenal,Everton,1,0,19,8,8,3,36.7,63.3,0,H
+1,33,Wolves,Crystal Palace,1,0,13,4,6,1,52.6,47.4,0,H
+1,33,Man City,Chelsea,0,1,16,12,7,5,50.0,50.0,0,A
+1,33,Liverpool,West Ham,1,0,11,9,6,3,44.4,55.6,0,H
+1,33,Luton,Brighton,1,0,6,5,2,2,35.2,64.8,0,H
+1,33,Tottenham,Fulham,1,0,8,4,4,1,33.0,67.0,0,H
+1,34,Crystal Palace,Sheffield Utd,2,0,17,6,8,1,47.5,52.5,0,H
+1,34,Everton,Luton,2,0,15,4,5,1,45.7,54.3,0,H
+1,34,Newcastle,Man United,0,0,12,8,5,3,48.7,51.3,0,D
+1,34,Brighton,Wolves,0,0,14,17,4,4,35.1,64.9,0,D
+1,34,Brentford,Chelsea,1,0,17,7,5,1,47.1,52.9,0,H
+1,34,Liverpool,Nottm Forest,0,0,13,1,4,0,30.0,70.0,0,D
+1,34,Aston Villa,Tottenham,0,1,9,9,3,2,40.5,59.5,0,A
+1,34,Arsenal,West Ham,0,0,12,1,3,0,47.7,52.3,0,D
+1,34,Bournemouth,Man City,0,0,14,4,6,1,40.0,60.0,0,D
+1,34,Burnley,Fulham,0,0,1,4,0,1,30.0,70.0,0,D
+1,35,Fulham,Wolves,0,0,9,11,5,3,30.0,70.0,0,D
+1,35,Burnley,Bournemouth,0,0,4,3,2,1,30.0,70.0,0,D
+1,35,Aston Villa,Nottm Forest,1,0,4,5,2,1,37.2,62.8,0,H
+1,35,Sheffield Utd,West Ham,2,1,10,5,4,2,30.0,70.0,0,H
+1,35,Chelsea,Everton,2,0,20,12,9,3,49.2,50.8,0,H
+1,35,Crystal Palace,Brighton,2,1,16,6,7,2,50.0,50.0,0,H
+1,35,Arsenal,Newcastle,1,0,10,7,5,3,47.8,52.2,0,H
+1,35,Tottenham,Liverpool,0,0,6,3,2,1,45.7,54.3,0,D
+1,35,Man United,Brentford,0,1,13,7,5,2,49.4,50.6,0,A
+1,35,Luton,Man City,1,1,7,10,3,3,30.0,70.0,0,D
+1,36,Luton,Brentford,0,0,12,10,4,3,30.0,70.0,0,D
+1,36,Tottenham,Liverpool,2,0,2,7,0,3,40.4,59.6,0,H
+1,36,Newcastle,Man City,0,0,23,7,9,2,49.0,51.0,0,D
+1,36,Nottm Forest,Everton,0,0,13,4,7,1,37.6,62.4,0,D
+1,36,Bournemouth,Man United,0,0,13,7,5,2,43.3,56.7,0,D
+1,36,Burnley,Crystal Palace,0,0,4,1,1,0,30.0,70.0,0,D
+1,36,Wolves,Sheffield Utd,1,0,11,1,4,0,47.1,52.9,0,H
+1,36,Aston Villa,Arsenal,0,2,12,3,5,1,30.1,69.9,0,A
+1,36,Chelsea,Brighton,0,1,11,10,6,4,65.2,34.8,0,A
+1,36,West Ham,Fulham,0,0,6,4,2,1,30.0,70.0,0,D
+1,37,Newcastle,Arsenal,1,0,16,11,7,4,43.3,56.7,0,H
+1,37,Fulham,Crystal Palace,0,0,4,4,1,1,30.0,70.0,0,D
+1,37,Tottenham,Luton,0,0,16,1,6,0,38.6,61.4,0,D
+1,37,Bournemouth,Man United,0,0,8,4,2,1,58.1,41.9,0,D
+1,37,Aston Villa,Chelsea,0,0,11,7,5,2,33.3,66.7,0,D
+1,37,Burnley,Everton,0,3,7,10,3,4,30.0,70.0,0,A
+1,37,Liverpool,Sheffield Utd,1,0,11,3,4,1,36.8,63.2,0,H
+1,37,West Ham,Brentford,0,1,1,10,0,4,30.0,70.0,0,A
+1,37,Wolves,Brighton,0,1,13,7,5,2,46.5,53.5,0,A
+1,37,Nottm Forest,Man City,1,1,8,11,2,4,39.1,60.9,0,D
+1,38,Wolves,Brighton,1,0,13,9,7,4,55.8,44.2,0,H
+1,38,Sheffield Utd,Man City,0,0,11,7,3,2,30.0,70.0,0,D
+1,38,Arsenal,Burnley,1,0,14,1,7,0,50.8,49.2,0,H
+1,38,Brentford,Luton,1,0,13,8,7,3,52.7,47.3,0,H
+1,38,Fulham,Newcastle,0,1,3,4,1,1,30.0,70.0,0,A
+1,38,Tottenham,West Ham,1,0,17,1,7,0,43.8,56.2,0,H
+1,38,Chelsea,Aston Villa,2,0,20,10,8,3,54.4,45.6,0,H
+1,38,Everton,Bournemouth,0,1,10,7,3,2,43.8,56.2,0,A
+1,38,Man United,Crystal Palace,0,2,12,4,4,1,47.2,52.8,0,A
+1,38,Nottm Forest,Liverpool,0,0,8,2,2,0,35.8,64.2,0,D
+2,1,Wolves,West Ham,2,0,11,4,3,1,48.9,51.1,0,H
+2,1,Liverpool,Bournemouth,1,0,16,8,7,3,46.8,53.2,0,H
+2,1,Sheffield Utd,Brighton,0,0,9,5,3,1,30.0,70.0,0,D
+2,1,Everton,Luton,1,0,13,1,5,0,54.5,45.5,0,H
+2,1,Arsenal,Newcastle,1,1,13,12,5,4,42.9,57.1,0,D
+2,1,Chelsea,Aston Villa,1,0,9,8,4,3,61.8,38.2,0,H
+2,1,Man City,Fulham,1,0,13,1,4,0,49.7,50.3,0,H
+2,1,Brentford,Crystal Palace,1,0,14,9,5,3,46.8,53.2,0,H
+2,1,Tottenham,Nottm Forest,0,0,10,4,5,1,39.6,60.4,0,D
+2,1,Man United,Burnley,2,0,15,1,7,0,42.5,57.5,0,H
+2,2,Tottenham,Brighton,0,0,8,1,3,0,35.4,64.6,0,D
+2,2,Fulham,Man United,0,0,8,12,4,3,30.0,70.0,0,D
+2,2,Luton,Bournemouth,1,1,9,6,3,1,34.6,65.4,0,D
+2,2,Aston Villa,West Ham,2,0,8,5,3,2,33.3,66.7,0,H
+2,2,Newcastle,Liverpool,1,0,9,5,4,2,44.1,55.9,0,H
+2,2,Crystal Palace,Arsenal,2,0,11,1,6,0,34.5,65.5,0,H
+2,2,Chelsea,Everton,1,0,11,1,4,0,60.1,39.9,0,H
+2,2,Nottm Forest,Man City,0,0,17,5,7,1,30.0,70.0,0,D
+2,2,Sheffield Utd,Burnley,1,0,7,1,3,0,30.0,70.0,0,H
+2,2,Brentford,Wolves,0,0,15,8,6,2,53.2,46.8,0,D
+2,3,Man City,Man United,0,0,16,10,7,3,57.7,42.3,1,D
+2,3,Nottm Forest,Crystal Palace,0,0,4,11,2,3,33.2,66.8,0,D
+2,3,Chelsea,Liverpool,1,0,12,11,6,3,64.5,35.5,0,H
+2,3,Brentford,West Ham,2,0,14,5,6,1,42.9,57.1,0,H
+2,3,Aston Villa,Sheffield Utd,1,1,14,5,6,1,41.3,58.7,0,D
+2,3,Luton,Arsenal,1,0,1,10,0,3,35.2,64.8,0,H
+2,3,Newcastle,Everton,0,0,13,9,6,3,55.1,44.9,0,D
+2,3,Fulham,Bournemouth,0,1,1,8,0,3,34.7,65.3,0,A
+2,3,Burnley,Wolves,0,1,1,9,0,2,30.0,70.0,0,A
+2,3,Tottenham,Brighton,0,0,12,5,5,1,30.0,70.0,0,D
+2,4,Liverpool,Aston Villa,0,1,2,9,0,2,33.5,66.5,0,A
+2,4,Everton,Man City,0,0,15,5,7,2,31.9,68.1,0,D
+2,4,Arsenal,Tottenham,2,0,16,11,5,2,46.2,53.8,1,H
+2,4,Man United,Luton,0,0,8,4,3,1,30.0,70.0,0,D
+2,4,Brighton,Nottm Forest,1,1,13,8,6,3,43.8,56.2,0,D
+2,4,Brentford,Crystal Palace,1,0,18,11,5,3,39.5,60.5,0,H
+2,4,West Ham,Wolves,0,1,9,12,2,4,30.0,70.0,0,A
+2,4,Burnley,Chelsea,0,0,6,11,3,3,30.0,70.0,0,D
+2,4,Bournemouth,Newcastle,1,1,10,7,3,2,30.9,69.1,0,D
+2,4,Sheffield Utd,Fulham,0,1,7,4,3,1,30.0,70.0,0,A
+2,5,Everton,Man City,0,0,16,11,5,4,50.2,49.8,0,D
+2,5,Fulham,Arsenal,1,0,2,3,0,0,30.0,70.0,0,H
+2,5,Nottm Forest,West Ham,1,1,13,11,6,4,30.0,70.0,0,D
+2,5,Man United,Tottenham,0,0,12,7,5,2,42.0,58.0,0,D
+2,5,Brentford,Luton,2,0,12,4,4,1,46.2,53.8,0,H
+2,5,Sheffield Utd,Chelsea,0,0,4,4,2,1,30.0,70.0,0,D
+2,5,Brighton,Burnley,2,0,13,7,6,3,46.1,53.9,0,H
+2,5,Crystal Palace,Liverpool,1,0,18,2,7,0,41.4,58.6,0,H
+2,5,Wolves,Newcastle,1,0,11,10,6,3,49.3,50.7,0,H
+2,5,Aston Villa,Bournemouth,1,1,21,13,7,5,36.8,63.2,0,D
+2,6,Chelsea,Nottm Forest,1,1,9,4,3,1,56.2,43.8,0,D
+2,6,Wolves,Arsenal,2,0,12,8,4,2,58.6,41.4,0,H
+2,6,Aston Villa,Man City,0,0,11,13,4,4,34.3,65.7,0,D
+2,6,Liverpool,Bournemouth,0,1,8,9,4,4,43.1,56.9,0,A
+2,6,Everton,Crystal Palace,0,0,9,14,4,4,50.4,49.6,0,D
+2,6,Burnley,Newcastle,1,1,3,12,1,3,30.0,70.0,0,D
+2,6,West Ham,Man United,0,0,2,12,1,3,30.0,70.0,0,D
+2,6,Brighton,Sheffield Utd,2,0,13,5,7,1,44.3,55.7,0,H
+2,6,Fulham,Tottenham,0,2,10,12,3,3,30.0,70.0,0,A
+2,6,Luton,Brentford,0,0,10,13,3,4,33.4,66.6,0,D
+2,7,Burnley,Sheffield Utd,1,0,8,2,3,0,30.0,70.0,0,H
+2,7,Arsenal,Aston Villa,0,0,15,2,7,0,44.5,55.5,0,D
+2,7,Everton,Liverpool,1,0,9,5,3,2,62.8,37.2,1,H
+2,7,Bournemouth,Brentford,0,0,7,9,2,2,40.8,59.2,0,D
+2,7,Crystal Palace,Fulham,0,0,10,9,4,2,39.7,60.3,0,D
+2,7,Man City,Nottm Forest,0,0,20,7,9,1,44.7,55.3,0,D
+2,7,Wolves,Tottenham,2,0,16,4,9,1,45.7,54.3,0,H
+2,7,Man United,Luton,1,0,14,2,6,0,46.9,53.1,0,H
+2,7,Newcastle,West Ham,1,0,8,6,3,2,50.6,49.4,0,H
+2,7,Chelsea,Brighton,1,0,11,6,4,2,50.5,49.5,0,H
+2,8,Burnley,Wolves,0,1,3,14,1,6,30.0,70.0,0,A
+2,8,Aston Villa,Liverpool,1,0,10,7,5,2,30.0,70.0,0,H
+2,8,Everton,Newcastle,1,0,14,12,7,4,49.1,50.9,0,H
+2,8,Crystal Palace,Man United,0,0,11,9,3,3,36.4,63.6,0,D
+2,8,Sheffield Utd,Man City,0,2,14,10,7,3,31.3,68.7,0,A
+2,8,Nottm Forest,Tottenham,0,0,7,2,2,0,37.0,63.0,0,D
+2,8,Bournemouth,Brentford,0,1,14,4,7,1,47.4,52.6,0,A
+2,8,West Ham,Arsenal,0,1,5,14,2,5,30.0,70.0,0,A
+2,8,Chelsea,Fulham,2,0,18,1,10,0,59.5,40.5,0,H
+2,8,Luton,Brighton,0,2,8,10,2,2,39.4,60.6,0,A
+2,9,Burnley,Brighton,0,0,1,11,0,5,30.0,70.0,0,D
+2,9,Liverpool,Man City,0,0,9,10,4,2,30.0,70.0,0,D
+2,9,West Ham,Nottm Forest,0,0,5,9,2,3,30.0,70.0,0,D
+2,9,Fulham,Luton,0,0,3,5,1,1,30.0,70.0,0,D
+2,9,Wolves,Brentford,0,0,10,13,4,3,42.1,57.9,0,D
+2,9,Crystal Palace,Aston Villa,2,1,17,4,5,1,43.9,56.1,0,H
+2,9,Newcastle,Tottenham,2,1,17,8,9,2,30.0,70.0,0,H
+2,9,Everton,Bournemouth,1,0,17,13,7,5,46.9,53.1,0,H
+2,9,Sheffield Utd,Arsenal,0,1,10,2,3,0,30.0,70.0,0,A
+2,9,Chelsea,Man United,0,0,17,8,6,2,57.7,42.3,0,D
+2,10,Aston Villa,Brentford,1,1,3,11,1,5,34.4,65.6,0,D
+2,10,West Ham,Newcastle,2,1,8,10,3,4,30.0,70.0,0,H
+2,10,Everton,Fulham,2,0,7,1,3,0,47.0,53.0,0,H
+2,10,Luton,Man City,2,1,5,13,2,5,35.7,64.3,0,H
+2,10,Chelsea,Nottm Forest,2,0,15,11,7,3,60.2,39.8,0,H
+2,10,Brighton,Man United,1,0,13,3,3,0,30.1,69.9,0,H
+2,10,Bournemouth,Burnley,1,0,13,6,4,2,30.0,70.0,0,H
+2,10,Arsenal,Crystal Palace,1,0,15,8,8,2,53.0,47.0,0,H
+2,10,Tottenham,Liverpool,2,0,9,4,5,1,37.7,62.3,0,H
+2,10,Sheffield Utd,Wolves,0,1,7,6,3,2,30.0,70.0,0,A
+2,11,Brighton,Fulham,2,0,17,6,5,2,55.3,44.7,0,H
+2,11,Sheffield Utd,Everton,1,2,12,12,3,5,30.0,70.0,0,A
+2,11,Bournemouth,Man United,0,1,16,15,4,3,39.7,60.3,0,A
+2,11,Burnley,Man City,0,0,6,15,3,5,30.0,70.0,0,D
+2,11,Chelsea,Crystal Palace,1,0,11,7,5,2,45.9,54.1,0,H
+2,11,Nottm Forest,Aston Villa,0,0,9,1,3,0,39.5,60.5,0,D
+2,11,Newcastle,Liverpool,1,0,13,7,4,2,53.6,46.4,0,H
+2,11,Tottenham,Brentford,1,1,13,15,4,5,38.7,61.3,0,D
+2,11,Arsenal,Wolves,1,1,16,8,6,3,36.5,63.5,0,D
+2,11,West Ham,Luton,0,1,3,6,1,1,30.0,70.0,0,A
+2,12,Arsenal,Tottenham,0,0,2,10,0,2,40.2,59.8,1,D
+2,12,Wolves,Man City,0,0,6,11,3,5,51.9,48.1,0,D
+2,12,Luton,Brentford,1,1,13,9,4,3,30.0,70.0,0,D
+2,12,Sheffield Utd,Man United,0,0,4,8,1,2,30.0,70.0,0,D
+2,12,Brighton,Aston Villa,0,1,14,8,4,3,41.7,58.3,0,A
+2,12,Burnley,Nottm Forest,1,1,9,7,4,2,30.0,70.0,0,D
+2,12,Fulham,Crystal Palace,0,0,10,3,4,1,30.0,70.0,0,D
+2,12,West Ham,Chelsea,0,2,3,16,1,6,30.0,70.0,0,A
+2,12,Liverpool,Bournemouth,1,0,12,6,6,1,30.0,70.0,0,H
+2,12,Everton,Newcastle,3,1,15,8,5,2,41.9,58.1,0,H
+2,13,Fulham,Wolves,1,0,11,8,6,2,30.0,70.0,0,H
+2,13,Arsenal,Liverpool,1,1,15,7,5,3,55.3,44.7,0,D
+2,13,Man City,Aston Villa,2,1,8,3,4,1,54.2,45.8,0,H
+2,13,Luton,Chelsea,0,1,1,10,0,2,30.0,70.0,0,A
+2,13,Tottenham,Burnley,0,0,2,1,0,0,30.0,70.0,0,D
+2,13,Brentford,West Ham,1,1,13,4,7,1,48.0,52.0,0,D
+2,13,Newcastle,Everton,0,0,17,6,8,2,47.7,52.3,0,D
+2,13,Crystal Palace,Man United,0,0,13,13,5,3,43.8,56.2,0,D
+2,13,Sheffield Utd,Nottm Forest,1,0,7,7,3,2,30.0,70.0,0,H
+2,13,Bournemouth,Brighton,1,0,19,6,10,1,31.6,68.4,0,H
+2,14,Wolves,Tottenham,1,0,10,8,5,2,44.4,55.6,0,H
+2,14,Brighton,Nottm Forest,0,0,17,5,7,1,30.0,70.0,0,D
+2,14,Sheffield Utd,Brentford,1,3,11,8,6,3,30.0,70.0,0,A
+2,14,Crystal Palace,Man City,0,0,8,8,3,2,41.9,58.1,0,D
+2,14,West Ham,Chelsea,0,0,7,5,2,1,30.0,70.0,0,D
+2,14,Man United,Fulham,0,0,20,1,8,0,54.9,45.1,0,D
+2,14,Newcastle,Bournemouth,0,0,14,5,4,2,47.3,52.7,0,D
+2,14,Arsenal,Burnley,1,0,7,1,3,0,36.8,63.2,0,H
+2,14,Liverpool,Luton,1,0,9,9,4,2,38.3,61.7,0,H
+2,14,Everton,Aston Villa,0,1,13,9,5,2,40.9,59.1,0,A
+2,15,Man City,West Ham,0,0,15,3,8,0,57.3,42.7,0,D
+2,15,Nottm Forest,Sheffield Utd,0,0,8,5,4,1,33.5,66.5,0,D
+2,15,Burnley,Aston Villa,0,0,13,3,5,1,30.0,70.0,0,D
+2,15,Everton,Tottenham,1,1,15,3,8,1,39.7,60.3,0,D
+2,15,Brentford,Newcastle,1,0,9,9,3,3,56.3,43.7,0,H
+2,15,Crystal Palace,Fulham,1,0,15,7,5,3,53.5,46.5,0,H
+2,15,Chelsea,Luton,2,0,17,13,10,3,50.9,49.1,0,H
+2,15,Bournemouth,Liverpool,1,0,13,8,7,3,47.1,52.9,0,H
+2,15,Brighton,Wolves,1,0,17,11,5,4,48.3,51.7,0,H
+2,15,Arsenal,Man United,0,0,7,6,2,2,41.7,58.3,0,D
+2,16,West Ham,Aston Villa,1,1,5,14,1,5,30.0,70.0,0,D
+2,16,Bournemouth,Sheffield Utd,0,0,12,4,5,1,32.8,67.2,0,D
+2,16,Man United,Brentford,1,1,12,10,6,3,43.9,56.1,0,D
+2,16,Crystal Palace,Wolves,2,1,11,9,4,3,44.2,55.8,0,H
+2,16,Fulham,Luton,1,0,5,3,2,1,30.0,70.0,0,H
+2,16,Everton,Liverpool,0,0,15,3,4,0,46.7,53.3,1,D
+2,16,Man City,Chelsea,1,1,8,9,3,4,60.9,39.1,0,D
+2,16,Brighton,Arsenal,1,0,11,8,4,3,44.5,55.5,0,H
+2,16,Newcastle,Tottenham,1,0,15,8,5,2,56.7,43.3,0,H
+2,16,Burnley,Nottm Forest,0,1,7,4,2,1,30.0,70.0,0,A
+2,17,Nottm Forest,West Ham,1,0,14,4,6,1,37.1,62.9,0,H
+2,17,Newcastle,Everton,0,0,9,8,5,3,49.6,50.4,0,D
+2,17,Sheffield Utd,Luton,0,0,7,7,2,2,30.0,70.0,0,D
+2,17,Aston Villa,Burnley,0,0,10,3,3,1,30.0,70.0,0,D
+2,17,Chelsea,Liverpool,1,0,18,12,8,5,52.9,47.1,0,H
+2,17,Man United,Fulham,0,0,11,3,6,1,30.7,69.3,0,D
+2,17,Man City,Bournemouth,1,0,16,12,5,5,43.6,56.4,0,H
+2,17,Brighton,Wolves,0,0,16,6,7,2,54.7,45.3,0,D
+2,17,Crystal Palace,Brentford,1,1,14,8,5,3,38.9,61.1,0,D
+2,17,Tottenham,Arsenal,0,1,12,6,4,1,30.0,70.0,1,A
+2,18,Fulham,Wolves,0,1,2,13,1,5,30.0,70.0,0,A
+2,18,Aston Villa,Bournemouth,1,0,5,11,2,4,30.7,69.3,0,H
+2,18,Man City,Chelsea,2,0,19,8,8,3,52.4,47.6,0,H
+2,18,Burnley,Brighton,0,0,10,9,4,3,30.9,69.1,0,D
+2,18,West Ham,Brentford,0,0,7,6,2,2,30.0,70.0,0,D
+2,18,Newcastle,Man United,3,0,21,6,11,1,45.0,55.0,0,H
+2,18,Sheffield Utd,Nottm Forest,1,0,9,1,2,0,30.0,70.0,0,H
+2,18,Everton,Liverpool,0,2,16,7,8,3,30.0,70.0,1,A
+2,18,Crystal Palace,Luton,2,0,13,3,5,0,55.5,44.5,0,H
+2,18,Tottenham,Arsenal,0,0,12,10,7,4,46.8,53.2,1,D
+2,19,Crystal Palace,Nottm Forest,1,0,11,4,6,1,45.1,54.9,0,H
+2,19,Man United,Sheffield Utd,2,0,13,4,5,1,39.7,60.3,0,H
+2,19,Newcastle,Luton,1,0,15,8,7,3,38.5,61.5,0,H
+2,19,West Ham,Liverpool,0,0,3,3,1,1,30.0,70.0,0,D
+2,19,Chelsea,Bournemouth,1,2,15,7,5,2,42.7,57.3,0,A
+2,19,Wolves,Man City,0,1,8,8,3,2,41.5,58.5,0,A
+2,19,Burnley,Brighton,0,1,3,8,1,3,30.0,70.0,0,A
+2,19,Everton,Fulham,0,0,13,4,7,1,52.1,47.9,0,D
+2,19,Arsenal,Aston Villa,2,0,15,7,6,2,41.3,58.7,0,H
+2,19,Brentford,Tottenham,1,0,15,7,8,3,57.2,42.8,0,H
+2,20,Fulham,Man City,0,1,3,4,1,1,30.0,70.0,0,A
+2,20,Luton,Bournemouth,0,0,10,4,5,1,30.0,70.0,0,D
+2,20,Liverpool,Wolves,0,0,3,8,1,3,34.9,65.1,0,D
+2,20,Burnley,Brentford,0,1,8,10,3,3,30.0,70.0,0,A
+2,20,Chelsea,Newcastle,2,0,23,11,12,4,45.6,54.4,0,H
+2,20,Nottm Forest,Aston Villa,1,0,4,11,1,3,37.6,62.4,0,H
+2,20,Tottenham,Everton,2,1,18,12,7,4,33.8,66.2,0,H
+2,20,Crystal Palace,Brighton,2,0,21,9,9,4,45.2,54.8,0,H
+2,20,Arsenal,Sheffield Utd,1,0,7,6,2,2,48.7,51.3,0,H
+2,20,West Ham,Man United,1,1,6,7,2,2,30.0,70.0,0,D
+2,21,Brighton,West Ham,2,0,16,1,5,0,44.7,55.3,0,H
+2,21,Man United,Burnley,0,0,10,4,4,1,40.9,59.1,0,D
+2,21,Aston Villa,Fulham,0,0,11,2,4,0,51.0,49.0,0,D
+2,21,Everton,Brentford,0,0,9,11,3,5,58.0,42.0,0,D
+2,21,Sheffield Utd,Arsenal,1,2,8,15,3,5,30.0,70.0,0,A
+2,21,Man City,Wolves,1,0,15,9,5,3,42.6,57.4,0,H
+2,21,Luton,Nottm Forest,0,1,16,7,6,2,31.3,68.7,0,A
+2,21,Liverpool,Crystal Palace,0,1,7,11,2,4,30.1,69.9,0,A
+2,21,Chelsea,Bournemouth,2,0,13,6,7,2,59.2,40.8,0,H
+2,21,Tottenham,Newcastle,2,1,10,9,3,2,39.1,60.9,0,H
+2,22,Chelsea,Arsenal,2,0,18,6,9,1,49.3,50.7,1,H
+2,22,Aston Villa,Liverpool,2,0,13,5,5,1,30.0,70.0,0,H
+2,22,Tottenham,Everton,0,0,10,3,3,0,35.7,64.3,0,D
+2,22,Wolves,Burnley,2,0,21,1,6,0,44.6,55.4,0,H
+2,22,Luton,Man City,1,0,11,9,5,2,30.0,70.0,0,H
+2,22,Brentford,Crystal Palace,2,0,8,12,4,4,45.3,54.7,0,H
+2,22,Newcastle,Sheffield Utd,2,0,17,7,9,2,48.7,51.3,0,H
+2,22,Bournemouth,Fulham,1,0,13,1,7,0,35.7,64.3,0,H
+2,22,Nottm Forest,Brighton,0,0,9,3,3,1,31.6,68.4,0,D
+2,22,West Ham,Man United,0,1,2,4,1,1,30.0,70.0,0,A
+2,23,Liverpool,Brentford,0,1,11,14,4,6,34.2,65.8,0,A
+2,23,Nottm Forest,Everton,0,0,8,5,2,1,33.3,66.7,0,D
+2,23,Aston Villa,Chelsea,0,1,11,5,6,2,30.0,70.0,0,A
+2,23,Newcastle,Luton,1,0,12,1,7,0,53.1,46.9,0,H
+2,23,Arsenal,Wolves,1,0,15,2,5,0,50.3,49.7,0,H
+2,23,Bournemouth,Crystal Palace,2,0,11,15,6,6,36.7,63.3,0,H
+2,23,Fulham,Burnley,0,0,1,1,0,0,30.0,70.0,0,D
+2,23,West Ham,Brighton,0,1,1,10,0,3,30.0,70.0,0,A
+2,23,Man United,Tottenham,0,0,13,9,5,2,35.3,64.7,0,D
+2,23,Sheffield Utd,Man City,0,1,10,14,3,5,30.0,70.0,0,A
+2,24,Newcastle,Brentford,1,0,16,6,6,2,52.6,47.4,0,H
+2,24,Everton,Nottm Forest,1,0,11,1,3,0,50.0,50.0,0,H
+2,24,Tottenham,Sheffield Utd,1,0,7,1,3,0,39.4,60.6,0,H
+2,24,Man City,Luton,1,0,14,1,5,0,46.9,53.1,0,H
+2,24,Man United,Chelsea,0,1,10,14,4,4,30.8,69.2,0,A
+2,24,West Ham,Burnley,0,1,1,5,0,2,30.0,70.0,0,A
+2,24,Brighton,Wolves,1,2,12,2,4,0,40.6,59.4,0,A
+2,24,Liverpool,Aston Villa,0,0,11,6,3,2,34.8,65.2,0,D
+2,24,Fulham,Arsenal,1,0,8,11,4,5,30.0,70.0,0,H
+2,24,Crystal Palace,Bournemouth,2,0,4,7,1,3,45.7,54.3,0,H
+2,25,Nottm Forest,Chelsea,0,0,10,8,5,3,40.0,60.0,0,D
+2,25,Man United,Crystal Palace,0,0,12,2,4,0,40.7,59.3,0,D
+2,25,Brentford,Brighton,0,1,16,9,6,4,47.7,52.3,0,A
+2,25,West Ham,Fulham,0,0,4,3,2,1,30.0,70.0,0,D
+2,25,Everton,Luton,1,0,13,6,4,2,41.0,59.0,0,H
+2,25,Wolves,Burnley,1,0,6,1,3,0,52.8,47.2,0,H
+2,25,Liverpool,Aston Villa,0,0,11,2,6,0,41.4,58.6,0,D
+2,25,Man City,Arsenal,1,1,18,5,6,1,70.0,30.0,0,D
+2,25,Newcastle,Sheffield Utd,0,0,13,4,4,1,37.5,62.5,0,D
+2,25,Bournemouth,Tottenham,1,0,9,10,2,3,36.6,63.4,0,H
+2,26,West Ham,Newcastle,0,0,1,12,0,4,30.0,70.0,0,D
+2,26,Sheffield Utd,Crystal Palace,0,2,3,13,1,4,30.0,70.0,0,A
+2,26,Aston Villa,Liverpool,0,1,8,4,4,1,37.4,62.6,0,A
+2,26,Luton,Fulham,1,0,1,1,0,0,39.9,60.1,0,H
+2,26,Brentford,Nottm Forest,1,0,15,1,7,0,42.9,57.1,0,H
+2,26,Bournemouth,Brighton,1,0,11,8,5,3,39.1,60.9,0,H
+2,26,Everton,Man City,0,0,16,10,4,4,45.1,54.9,0,D
+2,26,Man United,Tottenham,0,0,8,6,4,1,49.5,50.5,0,D
+2,26,Chelsea,Arsenal,0,0,16,7,7,2,60.1,39.9,1,D
+2,26,Wolves,Burnley,1,0,8,6,4,2,52.9,47.1,0,H
+2,27,Chelsea,Brighton,3,0,16,15,7,4,54.1,45.9,0,H
+2,27,Brentford,Sheffield Utd,1,0,10,1,4,0,58.3,41.7,0,H
+2,27,Wolves,Aston Villa,2,0,17,6,9,2,41.2,58.8,0,H
+2,27,Bournemouth,Arsenal,0,0,11,9,3,2,36.9,63.1,0,D
+2,27,Crystal Palace,Luton,0,0,11,9,3,2,37.7,62.3,0,D
+2,27,Man United,Fulham,1,0,7,1,2,0,36.1,63.9,0,H
+2,27,Liverpool,Nottm Forest,0,1,10,6,4,2,37.9,62.1,0,A
+2,27,Man City,Tottenham,0,0,7,2,3,0,53.0,47.0,0,D
+2,27,West Ham,Burnley,0,0,5,2,2,0,30.0,70.0,0,D
+2,27,Newcastle,Everton,1,1,15,6,8,2,53.6,46.4,0,D
+2,28,Wolves,Luton,1,0,14,1,8,0,40.7,59.3,0,H
+2,28,Brighton,West Ham,1,0,15,3,7,1,54.4,45.6,0,H
+2,28,Nottm Forest,Crystal Palace,0,0,10,11,4,4,34.6,65.4,0,D
+2,28,Arsenal,Tottenham,1,0,21,2,11,0,60.6,39.4,1,H
+2,28,Everton,Chelsea,1,1,9,11,5,3,41.2,58.8,0,D
+2,28,Bournemouth,Aston Villa,1,0,9,7,4,2,51.7,48.3,0,H
+2,28,Liverpool,Newcastle,0,0,10,14,5,4,34.8,65.2,0,D
+2,28,Burnley,Fulham,1,0,6,1,3,0,30.0,70.0,0,H
+2,28,Man City,Man United,1,0,12,12,4,3,58.4,41.6,1,H
+2,28,Sheffield Utd,Brentford,0,2,12,14,6,4,30.0,70.0,0,A
+2,29,Newcastle,Fulham,0,0,17,2,7,0,55.4,44.6,0,D
+2,29,Crystal Palace,Nottm Forest,4,0,14,3,5,1,42.1,57.9,0,H
+2,29,Bournemouth,West Ham,0,1,11,1,5,0,30.0,70.0,0,A
+2,29,Arsenal,Sheffield Utd,0,0,10,6,5,1,51.6,48.4,0,D
+2,29,Man City,Chelsea,2,0,19,15,10,5,46.5,53.5,0,H
+2,29,Brighton,Wolves,1,0,14,8,7,2,50.8,49.2,0,H
+2,29,Burnley,Brentford,0,1,8,12,4,5,30.0,70.0,0,A
+2,29,Tottenham,Luton,0,0,12,4,5,1,42.8,57.2,0,D
+2,29,Liverpool,Everton,0,0,12,8,5,3,37.2,62.8,1,D
+2,29,Man United,Aston Villa,2,0,4,6,1,2,32.8,67.2,0,H
+2,30,Man City,Chelsea,0,0,10,12,3,5,52.7,47.3,0,D
+2,30,Tottenham,Brighton,1,0,5,11,2,3,43.7,56.3,0,H
+2,30,Bournemouth,Luton,2,0,11,5,6,1,41.6,58.4,0,H
+2,30,Arsenal,Brentford,1,0,13,9,4,3,38.0,62.0,0,H
+2,30,Liverpool,Everton,0,0,4,13,1,6,32.7,67.3,1,D
+2,30,Newcastle,Sheffield Utd,1,0,13,7,7,2,47.9,52.1,0,H
+2,30,West Ham,Man United,0,0,7,9,2,2,30.0,70.0,0,D
+2,30,Fulham,Crystal Palace,1,1,9,7,4,3,30.0,70.0,0,D
+2,30,Wolves,Burnley,2,0,20,1,6,0,42.2,57.8,0,H
+2,30,Aston Villa,Nottm Forest,1,0,11,6,4,2,30.0,70.0,0,H
+2,31,Everton,Luton,1,0,14,6,5,2,38.4,61.6,0,H
+2,31,Newcastle,Chelsea,1,1,18,9,10,3,48.0,52.0,0,D
+2,31,Brighton,Sheffield Utd,0,0,7,1,3,0,49.2,50.8,0,D
+2,31,Fulham,Crystal Palace,1,2,3,4,1,1,30.0,70.0,0,A
+2,31,Liverpool,Man City,0,0,11,8,4,3,32.7,67.3,0,D
+2,31,Man United,Nottm Forest,2,0,13,7,5,2,43.6,56.4,0,H
+2,31,Arsenal,Brentford,0,0,13,8,5,3,41.6,58.4,0,D
+2,31,Wolves,West Ham,2,0,17,2,8,0,36.7,63.3,0,H
+2,31,Tottenham,Aston Villa,0,0,15,5,5,2,45.0,55.0,0,D
+2,31,Bournemouth,Burnley,2,0,14,4,6,1,49.2,50.8,0,H
+2,32,Man United,Everton,1,0,18,13,8,5,44.8,55.2,0,H
+2,32,West Ham,Crystal Palace,0,1,3,9,1,4,30.0,70.0,0,A
+2,32,Wolves,Burnley,2,0,13,3,6,0,36.9,63.1,0,H
+2,32,Brentford,Arsenal,1,1,15,15,6,4,48.7,51.3,0,D
+2,32,Newcastle,Liverpool,2,0,15,4,6,1,62.2,37.8,0,H
+2,32,Bournemouth,Fulham,1,0,11,5,5,2,40.6,59.4,0,H
+2,32,Man City,Tottenham,1,0,8,1,4,0,55.0,45.0,0,H
+2,32,Brighton,Luton,2,0,11,11,5,3,47.9,52.1,0,H
+2,32,Nottm Forest,Chelsea,0,1,17,14,7,5,30.0,70.0,0,A
+2,32,Aston Villa,Sheffield Utd,0,1,9,11,3,3,31.3,68.7,0,A
+2,33,Liverpool,Arsenal,1,0,6,1,2,0,34.1,65.9,0,H
+2,33,Chelsea,Luton,1,0,18,12,7,5,59.0,41.0,0,H
+2,33,Fulham,Crystal Palace,0,0,1,7,0,3,30.0,70.0,0,D
+2,33,Brighton,Man United,2,0,18,5,10,1,58.7,41.3,0,H
+2,33,Man City,West Ham,1,0,3,2,1,0,61.3,38.7,0,H
+2,33,Wolves,Newcastle,0,0,13,14,6,6,43.1,56.9,0,D
+2,33,Tottenham,Sheffield Utd,1,0,11,6,5,2,30.0,70.0,0,H
+2,33,Aston Villa,Burnley,0,0,10,7,3,2,30.0,70.0,0,D
+2,33,Nottm Forest,Everton,1,0,11,7,5,2,30.0,70.0,0,H
+2,33,Bournemouth,Brentford,1,0,15,13,7,3,30.0,70.0,0,H
+2,34,Nottm Forest,Newcastle,0,1,8,12,3,3,30.0,70.0,0,A
+2,34,Fulham,Tottenham,0,1,4,7,2,2,30.0,70.0,0,A
+2,34,Liverpool,Arsenal,1,1,10,3,4,0,31.6,68.4,0,D
+2,34,Brentford,Crystal Palace,1,0,18,9,5,3,47.8,52.2,0,H
+2,34,Everton,Sheffield Utd,1,0,11,1,6,0,31.8,68.2,0,H
+2,34,Chelsea,Bournemouth,0,0,24,6,9,1,54.4,45.6,0,D
+2,34,Aston Villa,West Ham,1,0,10,7,3,1,34.3,65.7,0,H
+2,34,Man United,Burnley,0,0,5,1,1,0,43.4,56.6,0,D
+2,34,Man City,Luton,0,0,16,10,7,4,49.7,50.3,0,D
+2,34,Wolves,Brighton,0,1,14,14,7,3,53.7,46.3,0,A
+2,35,Sheffield Utd,Nottm Forest,0,0,4,11,2,3,30.0,70.0,0,D
+2,35,Bournemouth,Tottenham,0,0,8,4,3,1,32.7,67.3,0,D
+2,35,Brighton,Luton,1,0,6,4,3,1,51.1,48.9,0,H
+2,35,Chelsea,Brentford,2,0,11,3,3,1,46.0,54.0,0,H
+2,35,Newcastle,Man City,1,0,12,15,4,6,54.4,45.6,0,H
+2,35,West Ham,Burnley,0,0,4,1,1,0,30.0,70.0,0,D
+2,35,Liverpool,Aston Villa,1,0,13,5,6,2,30.0,70.0,0,H
+2,35,Crystal Palace,Arsenal,1,1,15,13,6,6,60.6,39.4,0,D
+2,35,Fulham,Everton,0,1,1,5,0,2,30.0,70.0,0,A
+2,35,Man United,Wolves,1,1,8,6,4,2,47.5,52.5,0,D
+2,36,Wolves,Everton,2,1,14,12,4,3,45.4,54.6,0,H
+2,36,Bournemouth,Man United,2,1,9,3,3,0,31.8,68.2,0,H
+2,36,Sheffield Utd,Burnley,2,0,5,3,2,0,30.0,70.0,0,H
+2,36,Fulham,Newcastle,1,1,4,3,1,1,30.0,70.0,0,D
+2,36,West Ham,Brighton,0,0,1,5,0,1,30.0,70.0,0,D
+2,36,Crystal Palace,Nottm Forest,0,1,16,6,5,1,37.8,62.2,0,A
+2,36,Liverpool,Arsenal,0,0,17,10,5,4,44.2,55.8,0,D
+2,36,Man City,Tottenham,1,0,15,12,5,4,44.7,55.3,0,H
+2,36,Aston Villa,Luton,1,1,15,8,6,3,30.0,70.0,0,D
+2,36,Brentford,Chelsea,2,0,15,8,6,2,70.0,30.0,0,H
+2,37,Brentford,Sheffield Utd,1,0,19,11,11,4,55.3,44.7,0,H
+2,37,Aston Villa,Wolves,0,0,2,8,1,2,31.5,68.5,0,D
+2,37,Burnley,Luton,0,0,1,4,0,1,30.0,70.0,0,D
+2,37,Chelsea,Arsenal,1,0,11,12,3,5,55.2,44.8,1,H
+2,37,Bournemouth,Tottenham,1,0,11,10,5,3,47.4,52.6,0,H
+2,37,Fulham,Man City,0,1,1,5,0,1,30.0,70.0,0,A
+2,37,Brighton,Nottm Forest,1,0,10,8,5,2,40.6,59.4,0,H
+2,37,West Ham,Newcastle,0,0,6,10,1,3,30.0,70.0,0,D
+2,37,Man United,Crystal Palace,0,0,13,9,7,2,36.9,63.1,0,D
+2,37,Liverpool,Everton,0,1,14,5,5,1,40.3,59.7,1,A
+2,38,Brentford,West Ham,2,0,15,8,7,3,40.4,59.6,0,H
+2,38,Everton,Tottenham,2,1,10,4,5,1,59.4,40.6,0,H
+2,38,Man City,Liverpool,0,0,14,3,7,1,42.3,57.7,0,D
+2,38,Burnley,Brighton,0,0,10,6,3,2,30.0,70.0,0,D
+2,38,Chelsea,Aston Villa,1,0,19,1,11,0,59.8,40.2,0,H
+2,38,Nottm Forest,Wolves,1,0,13,8,3,2,32.5,67.5,0,H
+2,38,Arsenal,Bournemouth,2,1,13,9,3,2,35.0,65.0,0,H
+2,38,Crystal Palace,Sheffield Utd,0,1,7,1,3,0,45.5,54.5,0,A
+2,38,Fulham,Newcastle,0,1,5,5,1,1,30.0,70.0,0,A
+2,38,Luton,Man United,0,0,3,11,1,4,32.2,67.8,0,D
+3,1,Liverpool,Wolves,0,0,5,8,1,3,32.2,67.8,0,D
+3,1,Luton,Man City,1,0,12,4,6,1,46.0,54.0,0,H
+3,1,Nottm Forest,Brighton,1,0,10,9,3,4,30.0,70.0,0,H
+3,1,Aston Villa,Brentford,0,0,9,5,4,1,30.0,70.0,0,D
+3,1,Burnley,Chelsea,0,0,6,6,2,2,30.0,70.0,0,D
+3,1,Sheffield Utd,Everton,2,0,1,3,0,1,30.0,70.0,0,H
+3,1,Fulham,Tottenham,0,1,10,6,4,2,30.0,70.0,0,A
+3,1,Newcastle,Crystal Palace,2,1,16,7,9,2,46.0,54.0,0,H
+3,1,Bournemouth,Arsenal,1,2,14,4,4,1,34.9,65.1,0,A
+3,1,West Ham,Man United,0,0,2,11,0,5,30.0,70.0,0,D
+3,2,Man United,Newcastle,0,0,8,6,4,2,38.4,61.6,0,D
+3,2,Brentford,Tottenham,0,1,13,8,7,2,40.6,59.4,0,A
+3,2,Chelsea,Luton,1,0,19,5,6,1,63.2,36.8,0,H
+3,2,Fulham,Crystal Palace,1,1,8,8,4,3,34.3,65.7,0,D
+3,2,Everton,Aston Villa,2,0,13,7,5,2,37.6,62.4,0,H
+3,2,Liverpool,Man City,0,1,9,12,4,4,30.0,70.0,0,A
+3,2,Bournemouth,Wolves,0,0,7,9,2,3,48.3,51.7,0,D
+3,2,Nottm Forest,Burnley,2,0,10,1,3,0,41.3,58.7,0,H
+3,2,West Ham,Arsenal,0,0,8,7,3,2,30.0,70.0,0,D
+3,2,Brighton,Sheffield Utd,2,0,10,6,3,1,32.6,67.4,0,H
+3,3,Liverpool,Aston Villa,1,0,20,2,10,0,30.0,70.0,0,H
+3,3,Nottm Forest,Crystal Palace,0,1,9,4,5,1,30.0,70.0,0,A
+3,3,Luton,Tottenham,0,0,13,8,4,3,30.0,70.0,0,D
+3,3,Man United,Burnley,0,0,15,5,6,2,44.9,55.1,0,D
+3,3,Fulham,Man City,0,0,9,7,4,2,30.0,70.0,0,D
+3,3,Everton,Sheffield Utd,2,0,18,10,5,2,51.4,48.6,0,H
+3,3,Chelsea,Wolves,2,0,13,12,7,4,54.4,45.6,0,H
+3,3,West Ham,Brighton,0,1,12,10,5,3,30.0,70.0,0,A
+3,3,Newcastle,Bournemouth,0,0,15,6,5,2,44.2,55.8,0,D
+3,3,Brentford,Arsenal,2,0,17,14,6,3,51.3,48.7,0,H
+3,4,Wolves,Man City,1,0,16,5,8,1,68.7,31.3,0,H
+3,4,Fulham,West Ham,0,1,8,2,3,0,30.0,70.0,0,A
+3,4,Man United,Liverpool,1,0,11,8,3,3,44.1,55.9,0,H
+3,4,Burnley,Aston Villa,0,1,6,7,2,2,30.0,70.0,0,A
+3,4,Chelsea,Everton,2,0,14,9,7,2,53.4,46.6,0,H
+3,4,Luton,Tottenham,0,1,8,2,2,0,30.0,70.0,0,A
+3,4,Nottm Forest,Arsenal,1,0,10,15,3,5,40.4,59.6,0,H
+3,4,Bournemouth,Brentford,0,1,10,8,3,2,39.0,61.0,0,A
+3,4,Newcastle,Crystal Palace,3,0,22,15,8,5,30.0,70.0,0,H
+3,4,Sheffield Utd,Brighton,0,0,8,4,4,1,30.0,70.0,0,D
+3,5,Everton,Bournemouth,2,0,18,10,10,3,46.2,53.8,0,H
+3,5,Chelsea,Newcastle,0,0,11,11,6,5,56.5,43.5,0,D
+3,5,Brighton,Burnley,0,0,5,1,2,0,46.4,53.6,0,D
+3,5,Man United,Liverpool,1,0,10,6,4,2,31.9,68.1,0,H
+3,5,West Ham,Man City,0,0,4,6,1,1,30.0,70.0,0,D
+3,5,Crystal Palace,Sheffield Utd,0,0,11,7,5,2,38.6,61.4,0,D
+3,5,Arsenal,Luton,1,0,12,1,6,0,47.8,52.2,0,H
+3,5,Aston Villa,Fulham,1,0,4,4,2,1,30.0,70.0,0,H
+3,5,Nottm Forest,Brentford,0,0,4,7,1,3,35.2,64.8,0,D
+3,5,Wolves,Tottenham,0,1,9,4,3,1,44.0,56.0,0,A
+3,6,Wolves,Man City,1,0,12,6,5,2,44.8,55.2,0,H
+3,6,Sheffield Utd,Nottm Forest,1,1,13,8,6,2,30.0,70.0,0,D
+3,6,Man United,Brentford,0,0,8,12,4,3,45.3,54.7,0,D
+3,6,Newcastle,Aston Villa,1,0,11,7,3,1,55.5,44.5,0,H
+3,6,Everton,Bournemouth,1,2,13,4,3,1,51.3,48.7,0,A
+3,6,Tottenham,Brighton,0,0,16,11,7,4,30.0,70.0,0,D
+3,6,Arsenal,Luton,1,0,9,8,4,2,53.0,47.0,0,H
+3,6,West Ham,Fulham,1,0,1,3,0,0,30.3,69.7,0,H
+3,6,Crystal Palace,Burnley,1,0,8,3,3,0,56.1,43.9,0,H
+3,6,Liverpool,Chelsea,0,0,8,5,4,2,40.2,59.8,0,D
+3,7,Arsenal,Liverpool,0,0,11,5,3,1,55.1,44.9,0,D
+3,7,Nottm Forest,Newcastle,0,1,7,7,2,3,32.2,67.8,0,A
+3,7,Everton,Aston Villa,0,0,8,7,4,2,41.2,58.8,0,D
+3,7,Brighton,Wolves,0,0,8,16,4,4,45.9,54.1,0,D
+3,7,Fulham,Man United,0,1,3,1,1,0,30.0,70.0,0,A
+3,7,Man City,Brentford,0,0,10,6,4,2,57.6,42.4,0,D
+3,7,Chelsea,Bournemouth,0,0,12,8,7,2,40.7,59.3,0,D
+3,7,West Ham,Burnley,2,0,5,1,2,0,30.0,70.0,0,H
+3,7,Crystal Palace,Luton,1,0,14,4,5,1,50.6,49.4,0,H
+3,7,Tottenham,Sheffield Utd,2,0,8,8,3,2,38.7,61.3,0,H
+3,8,Fulham,Brentford,0,0,10,7,3,2,30.0,70.0,0,D
+3,8,Wolves,Luton,1,0,15,4,5,1,55.9,44.1,0,H
+3,8,Newcastle,Tottenham,0,0,9,10,4,2,44.8,55.2,0,D
+3,8,Everton,Man United,1,2,14,7,8,3,52.9,47.1,0,A
+3,8,Man City,Aston Villa,2,0,6,11,1,3,63.7,36.3,0,H
+3,8,West Ham,Nottm Forest,0,0,6,4,2,1,30.0,70.0,0,D
+3,8,Arsenal,Brighton,1,0,15,11,5,4,48.1,51.9,0,H
+3,8,Crystal Palace,Liverpool,1,0,16,10,5,4,42.6,57.4,0,H
+3,8,Sheffield Utd,Burnley,0,0,6,1,3,0,30.0,70.0,0,D
+3,8,Bournemouth,Chelsea,1,2,18,9,8,3,40.4,59.6,0,A
+3,9,Aston Villa,Newcastle,0,0,15,7,6,3,30.5,69.5,0,D
+3,9,Arsenal,Liverpool,1,0,17,9,8,3,47.5,52.5,0,H
+3,9,Chelsea,Brentford,1,0,20,4,8,1,59.6,40.4,0,H
+3,9,Wolves,Bournemouth,1,0,12,10,6,4,57.1,42.9,0,H
+3,9,Nottm Forest,Luton,0,1,13,10,7,3,31.1,68.9,0,A
+3,9,Brighton,Man United,0,0,11,5,5,1,42.8,57.2,0,D
+3,9,Burnley,Fulham,0,0,1,2,0,0,30.0,70.0,0,D
+3,9,Sheffield Utd,West Ham,0,0,1,1,0,0,32.4,67.6,0,D
+3,9,Tottenham,Everton,1,0,19,5,6,1,37.7,62.3,0,H
+3,9,Man City,Crystal Palace,3,0,16,4,7,1,41.2,58.8,0,H
+3,10,Sheffield Utd,Liverpool,0,0,3,6,1,2,30.0,70.0,0,D
+3,10,Chelsea,Crystal Palace,1,0,20,12,6,5,42.0,58.0,0,H
+3,10,Burnley,Man United,0,0,8,1,4,0,30.0,70.0,0,D
+3,10,Brentford,Man City,2,0,10,9,5,4,42.8,57.2,0,H
+3,10,Bournemouth,Everton,0,0,13,9,4,3,47.5,52.5,0,D
+3,10,Wolves,West Ham,1,0,16,3,9,1,51.6,48.4,0,H
+3,10,Aston Villa,Fulham,0,0,9,5,4,1,37.0,63.0,0,D
+3,10,Newcastle,Brighton,0,1,14,11,7,5,47.4,52.6,0,A
+3,10,Tottenham,Nottm Forest,1,0,8,6,3,2,36.6,63.4,0,H
+3,10,Luton,Arsenal,2,0,11,7,4,2,35.4,64.6,0,H
+3,11,Liverpool,Luton,0,0,14,4,5,1,30.0,70.0,0,D
+3,11,West Ham,Burnley,1,1,5,2,1,0,30.0,70.0,0,D
+3,11,Wolves,Newcastle,0,1,13,5,7,1,52.2,47.8,0,A
+3,11,Tottenham,Crystal Palace,1,0,12,5,4,2,32.8,67.2,0,H
+3,11,Arsenal,Brighton,2,0,17,7,7,2,47.3,52.7,0,H
+3,11,Fulham,Nottm Forest,0,0,4,7,1,1,30.6,69.4,0,D
+3,11,Brentford,Chelsea,1,0,17,12,9,5,44.0,56.0,0,H
+3,11,Man United,Bournemouth,1,0,13,6,6,2,48.1,51.9,0,H
+3,11,Everton,Aston Villa,0,1,15,8,4,3,40.3,59.7,0,A
+3,11,Sheffield Utd,Man City,1,1,6,15,2,6,30.0,70.0,0,D
+3,12,Nottm Forest,Tottenham,1,0,16,8,6,2,30.0,70.0,0,H
+3,12,Brighton,Bournemouth,1,1,9,14,4,5,45.0,55.0,0,D
+3,12,Newcastle,Aston Villa,1,0,10,13,4,4,44.9,55.1,0,H
+3,12,Man City,Crystal Palace,1,0,15,9,6,2,49.5,50.5,0,H
+3,12,Burnley,Arsenal,1,0,8,5,4,2,30.0,70.0,0,H
+3,12,Sheffield Utd,Liverpool,1,0,11,14,6,5,30.0,70.0,0,H
+3,12,Luton,Chelsea,0,1,10,12,5,4,33.2,66.8,0,A
+3,12,Fulham,Everton,0,1,9,12,4,4,30.0,70.0,0,A
+3,12,West Ham,Man United,0,0,1,7,0,3,30.0,70.0,0,D
+3,12,Wolves,Brentford,1,0,15,8,4,3,40.7,59.3,0,H
+3,13,Liverpool,Everton,0,1,12,11,3,5,38.7,61.3,1,A
+3,13,Bournemouth,Man United,0,0,16,7,6,2,50.8,49.2,0,D
+3,13,Fulham,Brighton,1,1,3,12,1,3,30.0,70.0,0,D
+3,13,Tottenham,Man City,0,1,15,6,4,2,34.5,65.5,0,A
+3,13,Wolves,Aston Villa,1,0,9,5,5,1,41.0,59.0,0,H
+3,13,Sheffield Utd,Chelsea,0,2,5,10,2,2,32.7,67.3,0,A
+3,13,Arsenal,Newcastle,0,0,10,4,5,1,50.9,49.1,0,D
+3,13,Crystal Palace,Brentford,1,1,12,7,5,3,48.0,52.0,0,D
+3,13,Nottm Forest,Burnley,0,0,6,8,2,2,35.3,64.7,0,D
+3,13,Luton,West Ham,0,0,12,1,4,0,35.5,64.5,0,D
+3,14,Fulham,Burnley,0,0,5,6,2,1,30.0,70.0,0,D
+3,14,Man United,Nottm Forest,1,0,14,5,4,2,41.3,58.7,0,H
+3,14,West Ham,Newcastle,0,0,5,8,2,3,30.0,70.0,0,D
+3,14,Luton,Everton,1,1,7,7,3,3,35.2,64.8,0,D
+3,14,Aston Villa,Liverpool,1,0,8,1,3,0,31.1,68.9,0,H
+3,14,Brighton,Crystal Palace,2,0,12,5,4,1,42.9,57.1,0,H
+3,14,Tottenham,Brentford,1,1,5,14,2,4,38.5,61.5,0,D
+3,14,Arsenal,Man City,2,1,16,4,8,1,59.9,40.1,0,H
+3,14,Bournemouth,Chelsea,1,0,14,6,7,1,45.2,54.8,0,H
+3,14,Sheffield Utd,Wolves,1,2,7,9,3,4,37.6,62.4,0,A
+3,15,Chelsea,Luton,1,0,17,7,6,1,64.9,35.1,0,H
+3,15,Brighton,Fulham,2,0,12,1,6,0,40.2,59.8,0,H
+3,15,Bournemouth,Man United,0,0,17,14,9,6,40.9,59.1,0,D
+3,15,Nottm Forest,West Ham,1,0,7,1,2,0,35.1,64.9,0,H
+3,15,Wolves,Everton,1,1,20,14,6,5,38.2,61.8,0,D
+3,15,Sheffield Utd,Crystal Palace,0,0,9,5,4,2,32.7,67.3,0,D
+3,15,Man City,Tottenham,1,0,23,7,8,2,55.4,44.6,0,H
+3,15,Arsenal,Burnley,2,0,12,6,3,2,43.7,56.3,0,H
+3,15,Brentford,Newcastle,1,1,19,11,8,5,45.2,54.8,0,D
+3,15,Aston Villa,Liverpool,0,1,13,10,4,4,30.0,70.0,0,A
+3,16,Liverpool,Newcastle,0,0,5,8,2,3,31.9,68.1,0,D
+3,16,Brentford,Nottm Forest,2,1,17,4,6,1,39.7,60.3,0,H
+3,16,Burnley,Arsenal,0,0,5,3,2,1,30.0,70.0,0,D
+3,16,Wolves,Everton,0,1,9,14,3,3,56.0,44.0,0,A
+3,16,Sheffield Utd,Aston Villa,0,0,8,11,3,3,30.0,70.0,0,D
+3,16,Brighton,West Ham,2,0,11,4,4,1,35.3,64.7,0,H
+3,16,Bournemouth,Man City,0,0,14,7,7,3,37.8,62.2,0,D
+3,16,Chelsea,Man United,0,0,15,8,4,2,69.4,30.6,0,D
+3,16,Fulham,Crystal Palace,1,0,3,6,1,2,30.0,70.0,0,H
+3,16,Tottenham,Luton,2,0,13,6,7,2,35.3,64.7,0,H
+3,17,Man City,Wolves,2,0,16,9,8,2,54.0,46.0,0,H
+3,17,Bournemouth,Liverpool,0,0,5,10,2,4,36.1,63.9,0,D
+3,17,Everton,Tottenham,1,0,16,6,7,1,39.9,60.1,0,H
+3,17,Nottm Forest,Crystal Palace,1,0,15,2,8,0,42.7,57.3,0,H
+3,17,Aston Villa,Sheffield Utd,2,0,14,5,8,1,36.7,63.3,0,H
+3,17,West Ham,Brighton,0,1,2,7,0,2,30.0,70.0,0,A
+3,17,Newcastle,Man United,0,0,16,7,8,2,44.6,55.4,0,D
+3,17,Chelsea,Arsenal,2,0,15,2,5,0,52.6,47.4,1,H
+3,17,Fulham,Luton,0,0,7,1,2,0,30.0,70.0,0,D
+3,17,Burnley,Brentford,0,2,7,11,2,5,30.0,70.0,0,A
+3,18,Fulham,Crystal Palace,0,1,1,14,0,6,30.0,70.0,0,A
+3,18,Man City,Aston Villa,1,0,14,4,8,1,46.1,53.9,0,H
+3,18,Chelsea,West Ham,1,0,13,6,5,2,51.8,48.2,0,H
+3,18,Arsenal,Wolves,2,0,9,10,3,4,38.3,61.7,0,H
+3,18,Man United,Everton,2,0,11,10,3,3,44.7,55.3,0,H
+3,18,Sheffield Utd,Bournemouth,0,1,4,12,1,3,30.0,70.0,0,A
+3,18,Brentford,Nottm Forest,0,0,18,3,9,1,44.5,55.5,0,D
+3,18,Brighton,Luton,0,0,12,4,3,1,47.4,52.6,0,D
+3,18,Burnley,Newcastle,0,0,1,3,0,1,30.0,70.0,0,D
+3,18,Liverpool,Tottenham,1,0,10,10,5,4,40.2,59.8,0,H
+3,19,Liverpool,Bournemouth,2,0,11,10,5,3,36.5,63.5,0,H
+3,19,Man City,Luton,2,0,19,7,9,1,52.6,47.4,0,H
+3,19,Brighton,Man United,0,0,13,6,6,2,52.1,47.9,0,D
+3,19,Everton,Crystal Palace,0,1,16,5,7,1,39.1,60.9,0,A
+3,19,West Ham,Arsenal,0,2,5,12,1,3,30.0,70.0,0,A
+3,19,Chelsea,Burnley,2,0,13,9,4,2,54.2,45.8,0,H
+3,19,Newcastle,Nottm Forest,0,0,14,9,4,4,53.5,46.5,0,D
+3,19,Aston Villa,Sheffield Utd,0,0,11,4,3,1,30.0,70.0,0,D
+3,19,Wolves,Fulham,2,0,12,5,7,2,55.6,44.4,0,H
+3,19,Tottenham,Brentford,2,0,9,7,4,1,38.6,61.4,0,H
+3,20,Aston Villa,Arsenal,0,0,7,9,2,4,42.1,57.9,0,D
+3,20,Luton,Fulham,0,0,9,1,4,0,38.9,61.1,0,D
+3,20,Nottm Forest,Crystal Palace,0,1,17,6,8,2,37.0,63.0,0,A
+3,20,Tottenham,Brentford,0,0,9,5,4,1,38.1,61.9,0,D
+3,20,Wolves,Man United,0,0,20,4,7,1,46.2,53.8,0,D
+3,20,Sheffield Utd,Man City,1,2,9,9,3,3,30.0,70.0,0,A
+3,20,Burnley,Brighton,0,0,6,6,2,1,30.0,70.0,0,D
+3,20,Chelsea,West Ham,1,0,20,4,11,1,49.9,50.1,0,H
+3,20,Bournemouth,Newcastle,0,0,13,9,7,2,30.6,69.4,0,D
+3,20,Everton,Liverpool,1,1,12,7,4,1,42.3,57.7,1,D
+3,21,Liverpool,Bournemouth,2,1,11,10,5,4,30.0,70.0,0,H
+3,21,Everton,West Ham,1,0,7,6,3,2,38.4,61.6,0,H
+3,21,Brighton,Man United,0,0,10,5,4,1,37.9,62.1,0,D
+3,21,Sheffield Utd,Brentford,0,0,3,10,1,3,34.2,65.8,0,D
+3,21,Luton,Newcastle,0,0,6,10,2,4,30.0,70.0,0,D
+3,21,Man City,Wolves,1,1,11,7,6,3,44.6,55.4,0,D
+3,21,Arsenal,Fulham,1,0,14,3,5,0,48.6,51.4,0,H
+3,21,Burnley,Crystal Palace,2,0,13,7,5,2,30.0,70.0,0,H
+3,21,Nottm Forest,Aston Villa,1,0,10,1,3,0,31.3,68.7,0,H
+3,21,Tottenham,Chelsea,0,0,14,5,7,1,34.8,65.2,1,D
+3,22,Bournemouth,Brighton,1,0,11,8,5,2,38.6,61.4,0,H
+3,22,Nottm Forest,Chelsea,1,1,6,5,1,2,32.2,67.8,0,D
+3,22,Man City,Sheffield Utd,2,0,9,6,4,1,49.0,51.0,0,H
+3,22,West Ham,Liverpool,0,1,11,5,6,2,35.2,64.8,0,A
+3,22,Man United,Arsenal,0,0,11,3,4,0,38.9,61.1,0,D
+3,22,Fulham,Brentford,0,1,6,6,2,2,30.0,70.0,0,A
+3,22,Tottenham,Everton,0,1,14,6,5,2,30.0,70.0,0,A
+3,22,Wolves,Aston Villa,1,0,18,7,8,3,59.2,40.8,0,H
+3,22,Burnley,Luton,0,0,5,6,2,2,30.0,70.0,0,D
+3,22,Crystal Palace,Newcastle,3,0,17,10,7,2,45.9,54.1,0,H
+3,23,Brighton,Crystal Palace,1,0,15,5,7,1,42.4,57.6,0,H
+3,23,Aston Villa,Fulham,1,0,7,3,4,1,40.2,59.8,0,H
+3,23,Liverpool,Luton,0,0,5,7,1,2,33.5,66.5,0,D
+3,23,Sheffield Utd,Wolves,0,1,7,8,3,2,30.0,70.0,0,A
+3,23,Newcastle,Bournemouth,1,0,17,8,5,2,50.0,50.0,0,H
+3,23,Nottm Forest,Man United,0,0,8,10,3,2,30.0,70.0,0,D
+3,23,West Ham,Arsenal,0,0,5,8,1,2,30.0,70.0,0,D
+3,23,Chelsea,Everton,2,0,11,9,4,4,39.0,61.0,0,H
+3,23,Tottenham,Brentford,1,0,7,15,3,4,34.9,65.1,0,H
+3,23,Burnley,Man City,0,0,1,9,0,4,30.0,70.0,0,D
+3,24,Tottenham,Liverpool,1,0,14,7,7,2,42.9,57.1,0,H
+3,24,Brighton,Arsenal,1,0,13,14,7,3,44.1,55.9,0,H
+3,24,Luton,Fulham,0,0,8,5,4,2,34.9,65.1,0,D
+3,24,West Ham,Nottm Forest,1,0,1,5,0,1,30.0,70.0,0,H
+3,24,Man City,Sheffield Utd,1,0,11,6,4,1,48.1,51.9,0,H
+3,24,Everton,Aston Villa,1,0,12,7,4,1,40.1,59.9,0,H
+3,24,Crystal Palace,Brentford,1,1,5,5,1,1,56.3,43.7,0,D
+3,24,Newcastle,Bournemouth,0,1,16,5,8,1,46.7,53.3,0,A
+3,24,Chelsea,Man United,1,0,22,1,10,0,52.4,47.6,0,H
+3,24,Burnley,Wolves,0,0,5,5,1,2,30.0,70.0,0,D
+3,25,Brighton,Crystal Palace,0,0,12,6,5,2,37.4,62.6,0,D
+3,25,Brentford,Luton,0,0,16,5,5,1,43.4,56.6,0,D
+3,25,Liverpool,Newcastle,0,0,9,8,4,3,36.2,63.8,0,D
+3,25,Arsenal,Nottm Forest,1,0,7,8,2,2,42.2,57.8,0,H
+3,25,Burnley,Sheffield Utd,0,0,9,1,3,0,30.0,70.0,0,D
+3,25,Wolves,Chelsea,1,1,13,8,4,2,48.8,51.2,0,D
+3,25,Man City,Everton,2,0,21,5,8,2,53.2,46.8,0,H
+3,25,Fulham,West Ham,0,0,8,3,3,1,30.0,70.0,0,D
+3,25,Bournemouth,Aston Villa,0,0,20,7,11,3,43.0,57.0,0,D
+3,25,Tottenham,Man United,1,0,10,12,4,5,43.4,56.6,0,H
+3,26,Brighton,Man City,0,0,13,2,6,0,47.3,52.7,0,D
+3,26,Burnley,Newcastle,0,0,4,6,1,2,30.0,70.0,0,D
+3,26,Sheffield Utd,Man United,0,1,7,7,2,1,30.0,70.0,0,A
+3,26,Tottenham,Everton,0,0,9,5,4,1,35.1,64.9,0,D
+3,26,Nottm Forest,Arsenal,1,1,9,10,4,3,32.3,67.7,0,D
+3,26,Fulham,Brentford,0,0,7,12,2,4,30.0,70.0,0,D
+3,26,Bournemouth,Liverpool,1,0,13,10,5,2,39.6,60.4,0,H
+3,26,West Ham,Crystal Palace,0,0,5,11,2,4,31.1,68.9,0,D
+3,26,Luton,Chelsea,0,0,6,5,3,1,44.7,55.3,0,D
+3,26,Aston Villa,Wolves,0,0,6,5,3,1,37.3,62.7,0,D
+3,27,Burnley,Man United,0,1,6,5,3,1,30.0,70.0,0,A
+3,27,Newcastle,Chelsea,1,0,10,10,4,2,36.5,63.5,0,H
+3,27,Brentford,Aston Villa,1,0,12,6,3,1,50.6,49.4,0,H
+3,27,Arsenal,Bournemouth,1,1,16,10,6,3,35.1,64.9,0,D
+3,27,Man City,Sheffield Utd,2,0,19,4,10,1,54.5,45.5,0,H
+3,27,Liverpool,Wolves,0,0,15,9,8,2,33.7,66.3,0,D
+3,27,Everton,Nottm Forest,0,0,5,6,2,1,61.0,39.0,0,D
+3,27,Luton,Crystal Palace,1,0,9,13,4,6,30.0,70.0,0,H
+3,27,Fulham,West Ham,0,0,6,1,2,0,30.0,70.0,0,D
+3,27,Tottenham,Brighton,1,1,18,11,7,5,33.5,66.5,0,D
+3,28,Brighton,West Ham,0,0,13,2,7,0,33.9,66.1,0,D
+3,28,Burnley,Liverpool,0,0,6,6,3,1,30.0,70.0,0,D
+3,28,Newcastle,Everton,0,2,13,11,4,4,43.1,56.9,0,A
+3,28,Tottenham,Arsenal,1,0,9,11,3,4,36.0,64.0,1,H
+3,28,Crystal Palace,Brentford,0,1,11,8,4,2,37.8,62.2,0,A
+3,28,Man United,Fulham,1,0,8,4,3,1,39.4,60.6,0,H
+3,28,Wolves,Luton,1,0,16,2,8,0,51.6,48.4,0,H
+3,28,Man City,Chelsea,0,0,18,8,5,3,61.3,38.7,0,D
+3,28,Aston Villa,Nottm Forest,0,0,6,4,3,1,34.3,65.7,0,D
+3,28,Bournemouth,Sheffield Utd,1,0,10,4,4,1,55.3,44.7,0,H
+3,29,Burnley,Man City,1,3,3,12,1,5,30.0,70.0,0,A
+3,29,Newcastle,Chelsea,2,0,16,6,7,2,58.0,42.0,0,H
+3,29,Brighton,Everton,0,0,5,6,2,2,41.1,58.9,0,D
+3,29,Fulham,Wolves,0,0,5,5,1,2,30.0,70.0,0,D
+3,29,Tottenham,Liverpool,0,1,11,13,6,4,42.9,57.1,0,A
+3,29,Crystal Palace,Luton,1,0,19,4,7,1,56.1,43.9,0,H
+3,29,Aston Villa,Man United,0,1,9,9,3,3,30.0,70.0,0,A
+3,29,Nottm Forest,Bournemouth,0,1,4,8,1,2,39.5,60.5,0,A
+3,29,Brentford,Arsenal,1,0,13,9,7,4,41.6,58.4,0,H
+3,29,Sheffield Utd,West Ham,0,0,1,2,0,0,30.0,70.0,0,D
+3,30,Brentford,Chelsea,0,1,15,13,4,3,54.6,45.4,0,A
+3,30,Brighton,Arsenal,0,0,7,13,2,6,46.2,53.8,0,D
+3,30,Bournemouth,Tottenham,2,0,8,1,2,0,52.2,47.8,0,H
+3,30,Man United,Luton,1,0,9,3,3,1,41.3,58.7,0,H
+3,30,Aston Villa,Sheffield Utd,0,0,11,7,4,2,32.1,67.9,0,D
+3,30,Burnley,Liverpool,0,1,5,7,1,3,30.0,70.0,0,A
+3,30,Everton,Nottm Forest,1,0,10,9,4,3,42.2,57.8,0,H
+3,30,Newcastle,Fulham,0,0,2,5,1,1,43.8,56.2,0,D
+3,30,West Ham,Crystal Palace,0,1,8,2,4,0,30.0,70.0,0,A
+3,30,Wolves,Man City,1,0,15,7,8,2,52.1,47.9,0,H
+3,31,Brighton,Arsenal,1,0,8,9,3,4,37.0,63.0,0,H
+3,31,Brentford,Wolves,0,0,8,8,3,3,46.2,53.8,0,D
+3,31,Everton,Newcastle,1,1,12,11,4,4,52.3,47.7,0,D
+3,31,West Ham,Crystal Palace,0,1,6,12,2,3,30.0,70.0,0,A
+3,31,Chelsea,Sheffield Utd,1,0,13,5,5,1,48.7,51.3,0,H
+3,31,Tottenham,Fulham,2,0,11,6,3,2,44.4,55.6,0,H
+3,31,Burnley,Man City,0,3,11,17,5,5,30.0,70.0,0,A
+3,31,Luton,Liverpool,1,0,7,5,2,1,30.0,70.0,0,H
+3,31,Nottm Forest,Aston Villa,0,0,9,5,4,2,46.7,53.3,0,D
+3,31,Man United,Bournemouth,1,0,15,4,6,1,39.2,60.8,0,H
+3,32,Wolves,Chelsea,1,2,15,12,5,5,45.1,54.9,0,A
+3,32,Burnley,Luton,0,0,3,6,1,2,30.0,70.0,0,D
+3,32,Bournemouth,Nottm Forest,1,0,9,11,4,5,34.8,65.2,0,H
+3,32,Arsenal,Crystal Palace,0,1,11,10,4,4,46.2,53.8,0,A
+3,32,Brentford,Brighton,2,0,10,10,3,4,40.7,59.3,0,H
+3,32,Man City,Liverpool,3,0,25,5,9,2,63.2,36.8,0,H
+3,32,Everton,Aston Villa,2,0,12,10,4,2,45.2,54.8,0,H
+3,32,West Ham,Sheffield Utd,0,0,10,7,5,3,30.0,70.0,0,D
+3,32,Newcastle,Fulham,1,0,15,1,7,0,48.1,51.9,0,H
+3,32,Man United,Tottenham,1,0,14,7,6,2,32.7,67.3,0,H
+3,33,Chelsea,Sheffield Utd,2,0,20,6,8,2,51.2,48.8,0,H
+3,33,Fulham,Bournemouth,0,0,9,5,5,1,30.0,70.0,0,D
+3,33,Brentford,Tottenham,1,0,11,8,6,3,39.7,60.3,0,H
+3,33,West Ham,Man United,0,1,5,4,2,1,30.0,70.0,0,A
+3,33,Crystal Palace,Nottm Forest,0,0,8,9,3,3,42.1,57.9,0,D
+3,33,Aston Villa,Wolves,0,1,9,9,2,3,34.7,65.3,0,A
+3,33,Arsenal,Liverpool,0,1,21,6,7,1,49.4,50.6,0,A
+3,33,Newcastle,Brighton,1,1,7,5,3,1,55.7,44.3,0,D
+3,33,Burnley,Luton,1,0,18,3,8,1,30.0,70.0,0,H
+3,33,Man City,Everton,2,1,15,6,4,1,39.0,61.0,0,H
+3,34,Brighton,Luton,0,0,9,9,5,3,41.8,58.2,0,D
+3,34,Newcastle,Crystal Palace,2,0,12,1,4,0,40.1,59.9,0,H
+3,34,Wolves,Everton,0,0,9,13,3,3,49.6,50.4,0,D
+3,34,Bournemouth,Fulham,2,0,7,8,2,2,49.5,50.5,0,H
+3,34,Tottenham,Burnley,2,0,1,6,0,2,41.7,58.3,0,H
+3,34,West Ham,Man United,0,1,3,9,1,3,30.0,70.0,0,A
+3,34,Liverpool,Brentford,0,0,9,5,4,1,36.5,63.5,0,D
+3,34,Nottm Forest,Aston Villa,0,0,9,5,4,2,50.6,49.4,0,D
+3,34,Arsenal,Sheffield Utd,1,0,16,3,9,0,50.7,49.3,0,H
+3,34,Man City,Chelsea,0,0,11,11,4,4,62.7,37.3,0,D
+3,35,Nottm Forest,Arsenal,0,0,11,11,4,3,33.3,66.7,0,D
+3,35,Sheffield Utd,Burnley,0,0,7,2,2,0,30.0,70.0,0,D
+3,35,West Ham,Crystal Palace,0,1,5,4,2,1,30.0,70.0,0,A
+3,35,Luton,Aston Villa,1,0,12,5,7,2,30.0,70.0,0,H
+3,35,Chelsea,Brighton,1,0,17,14,5,4,45.4,54.6,0,H
+3,35,Man United,Everton,1,0,6,9,2,3,52.2,47.8,0,H
+3,35,Tottenham,Wolves,0,0,10,16,3,6,40.2,59.8,0,D
+3,35,Bournemouth,Brentford,2,0,11,8,3,3,47.9,52.1,0,H
+3,35,Newcastle,Fulham,1,0,15,3,5,0,44.9,55.1,0,H
+3,35,Liverpool,Man City,0,1,17,5,9,2,35.3,64.7,0,A
+3,36,Tottenham,Fulham,0,0,14,1,4,0,30.0,70.0,0,D
+3,36,Burnley,Aston Villa,0,0,2,14,1,5,30.0,70.0,0,D
+3,36,Liverpool,Chelsea,1,1,13,12,5,5,40.5,59.5,0,D
+3,36,Man United,Brighton,0,0,12,11,6,2,38.1,61.9,0,D
+3,36,Wolves,Brentford,2,0,16,3,6,1,50.4,49.6,0,H
+3,36,Luton,Everton,0,2,9,13,3,5,30.0,70.0,0,A
+3,36,Sheffield Utd,Bournemouth,0,0,11,2,6,0,30.0,70.0,0,D
+3,36,Newcastle,West Ham,0,0,12,1,3,0,61.2,38.8,0,D
+3,36,Crystal Palace,Arsenal,0,1,10,14,5,4,48.0,52.0,0,A
+3,36,Nottm Forest,Man City,1,1,17,14,9,6,32.3,67.7,0,D
+3,37,Everton,Sheffield Utd,2,0,12,9,4,3,54.2,45.8,0,H
+3,37,Bournemouth,Tottenham,2,0,12,6,4,2,34.9,65.1,0,H
+3,37,West Ham,Chelsea,0,0,10,11,3,4,30.0,70.0,0,D
+3,37,Aston Villa,Man United,0,0,3,7,1,2,38.1,61.9,0,D
+3,37,Luton,Burnley,2,0,9,7,3,1,40.4,59.6,0,H
+3,37,Arsenal,Brighton,1,1,18,11,10,4,56.8,43.2,0,D
+3,37,Man City,Newcastle,2,0,19,10,9,4,47.8,52.2,0,H
+3,37,Wolves,Nottm Forest,3,0,16,2,7,0,46.1,53.9,0,H
+3,37,Liverpool,Crystal Palace,0,0,9,11,5,5,40.8,59.2,0,D
+3,37,Fulham,Brentford,1,2,11,16,5,7,30.0,70.0,0,A
+3,38,Nottm Forest,Crystal Palace,2,0,16,4,8,1,32.1,67.9,0,H
+3,38,Tottenham,Sheffield Utd,2,0,14,3,6,0,30.0,70.0,0,H
+3,38,Aston Villa,Man City,0,0,9,4,4,1,31.5,68.5,0,D
+3,38,Fulham,West Ham,1,0,8,5,4,2,30.0,70.0,0,H
+3,38,Man United,Wolves,0,0,12,7,4,2,44.9,55.1,0,D
+3,38,Everton,Newcastle,1,1,18,9,7,4,48.2,51.8,0,D
+3,38,Brighton,Luton,2,0,17,8,7,3,34.5,65.5,0,H
+3,38,Bournemouth,Arsenal,1,1,13,3,6,1,40.6,59.4,0,D
+3,38,Chelsea,Burnley,2,0,22,4,12,1,65.0,35.0,0,H
+3,38,Liverpool,Brentford,0,1,11,10,6,4,32.8,67.2,0,A
+4,1,Crystal Palace,Burnley,0,0,11,1,4,0,49.0,51.0,0,D
+4,1,Arsenal,Bournemouth,0,0,11,11,4,3,51.0,49.0,0,D
+4,1,West Ham,Fulham,0,0,3,8,1,3,30.0,70.0,0,D
+4,1,Chelsea,Brighton,0,0,15,9,5,3,45.3,54.7,0,D
+4,1,Aston Villa,Newcastle,1,1,8,4,3,1,35.1,64.9,0,D
+4,1,Tottenham,Man United,1,2,12,7,5,1,43.2,56.8,0,A
+4,1,Luton,Everton,0,0,10,11,4,3,30.0,70.0,0,D
+4,1,Man City,Liverpool,1,0,13,14,4,5,53.5,46.5,0,H
+4,1,Sheffield Utd,Brentford,1,0,4,10,1,3,30.0,70.0,0,H
+4,1,Nottm Forest,Wolves,0,0,4,4,1,1,30.0,70.0,0,D
+4,2,Newcastle,Brighton,0,2,17,6,9,2,45.9,54.1,0,A
+4,2,Chelsea,Tottenham,2,0,15,7,8,1,55.0,45.0,1,H
+4,2,Sheffield Utd,Nottm Forest,0,0,6,9,2,3,34.4,65.6,0,D
+4,2,Arsenal,Brentford,0,0,9,1,3,0,44.0,56.0,0,D
+4,2,Man City,Wolves,0,0,15,9,5,2,55.0,45.0,0,D
+4,2,Bournemouth,Everton,0,0,7,11,3,2,36.7,63.3,0,D
+4,2,Man United,Aston Villa,1,0,13,3,5,0,44.0,56.0,0,H
+4,2,Crystal Palace,Fulham,0,0,1,1,0,0,39.9,60.1,0,D
+4,2,Luton,Burnley,0,0,5,2,2,0,32.8,67.2,0,D
+4,2,West Ham,Liverpool,1,0,9,7,3,3,30.0,70.0,0,H
+4,3,Aston Villa,Man City,0,0,10,12,4,3,37.6,62.4,0,D
+4,3,Sheffield Utd,Arsenal,0,0,10,8,5,2,30.0,70.0,0,D
+4,3,Crystal Palace,Tottenham,0,0,12,5,4,2,34.6,65.4,0,D
+4,3,West Ham,Brighton,2,0,11,7,4,3,30.0,70.0,0,H
+4,3,Brentford,Chelsea,0,0,16,7,9,3,48.1,51.9,0,D
+4,3,Luton,Wolves,0,0,2,14,1,5,30.0,70.0,0,D
+4,3,Bournemouth,Everton,2,0,12,10,4,3,48.5,51.5,0,H
+4,3,Newcastle,Fulham,1,0,12,1,6,0,51.9,48.1,0,H
+4,3,Liverpool,Nottm Forest,2,1,7,3,2,1,48.2,51.8,0,H
+4,3,Man United,Burnley,0,0,15,2,8,0,30.0,70.0,0,D
+4,4,Bournemouth,Sheffield Utd,2,0,13,1,4,0,45.8,54.2,0,H
+4,4,Nottm Forest,Fulham,0,0,11,2,6,0,43.3,56.7,0,D
+4,4,West Ham,Wolves,0,1,10,9,3,3,30.0,70.0,0,A
+4,4,Luton,Newcastle,0,1,10,8,4,2,36.5,63.5,0,A
+4,4,Chelsea,Brentford,2,0,21,10,7,4,50.2,49.8,0,H
+4,4,Aston Villa,Everton,0,0,4,12,1,5,36.6,63.4,0,D
+4,4,Arsenal,Tottenham,0,0,14,5,5,2,45.7,54.3,1,D
+4,4,Man City,Man United,1,0,14,8,5,2,45.7,54.3,1,H
+4,4,Burnley,Crystal Palace,0,0,7,6,3,1,30.0,70.0,0,D
+4,4,Brighton,Liverpool,1,0,9,9,3,3,41.6,58.4,0,H
+4,5,Burnley,Wolves,0,2,5,11,2,3,30.0,70.0,0,A
+4,5,Everton,Sheffield Utd,0,1,13,6,3,2,47.7,52.3,0,A
+4,5,Brentford,Man United,0,0,13,5,5,1,54.4,45.6,0,D
+4,5,Aston Villa,Man City,0,2,9,14,5,4,41.9,58.1,0,A
+4,5,Arsenal,Fulham,2,0,13,2,4,0,39.8,60.2,0,H
+4,5,Liverpool,Tottenham,0,1,12,1,6,0,30.8,69.2,0,A
+4,5,Bournemouth,Crystal Palace,0,0,5,3,1,0,38.1,61.9,0,D
+4,5,Nottm Forest,Chelsea,0,0,7,12,3,4,30.0,70.0,0,D
+4,5,West Ham,Luton,0,1,3,12,1,5,30.0,70.0,0,A
+4,5,Newcastle,Brighton,2,0,18,12,10,3,41.4,58.6,0,H
+4,6,Burnley,West Ham,0,1,5,1,2,0,30.0,70.0,0,A
+4,6,Man City,Tottenham,1,0,17,11,7,3,43.3,56.7,0,H
+4,6,Bournemouth,Liverpool,1,0,13,11,6,5,43.4,56.6,0,H
+4,6,Everton,Brighton,2,1,14,7,7,2,41.2,58.8,0,H
+4,6,Chelsea,Nottm Forest,2,0,22,3,6,1,55.8,44.2,0,H
+4,6,Crystal Palace,Wolves,2,0,12,11,6,2,55.3,44.7,0,H
+4,6,Newcastle,Arsenal,0,0,12,11,6,5,34.8,65.2,0,D
+4,6,Sheffield Utd,Man United,0,1,4,7,1,3,35.2,64.8,0,A
+4,6,Luton,Aston Villa,0,0,11,5,4,1,34.4,65.6,0,D
+4,6,Brentford,Fulham,1,1,12,1,6,0,48.6,51.4,0,D
+4,7,Chelsea,Man United,2,0,15,4,4,1,57.4,42.6,0,H
+4,7,Liverpool,Tottenham,1,1,6,7,2,3,46.3,53.7,0,D
+4,7,Man City,Aston Villa,1,0,15,11,6,4,41.2,58.8,0,H
+4,7,Fulham,Burnley,0,0,7,1,3,0,30.0,70.0,0,D
+4,7,Luton,Brentford,0,1,4,10,1,3,40.6,59.4,0,A
+4,7,Bournemouth,Sheffield Utd,3,1,16,4,5,1,39.2,60.8,0,H
+4,7,Newcastle,Wolves,0,2,11,16,3,5,35.6,64.4,0,A
+4,7,Nottm Forest,Everton,0,0,8,8,3,2,41.7,58.3,0,D
+4,7,Brighton,Crystal Palace,0,1,7,5,3,1,39.7,60.3,0,A
+4,7,Arsenal,West Ham,1,0,13,1,4,0,41.6,58.4,0,H
+4,8,Crystal Palace,Wolves,0,0,10,10,5,3,37.5,62.5,0,D
+4,8,Bournemouth,Tottenham,0,0,16,9,8,3,49.6,50.4,0,D
+4,8,Liverpool,Newcastle,0,1,10,6,3,2,33.8,66.2,0,A
+4,8,Aston Villa,Sheffield Utd,0,1,11,5,5,2,30.0,70.0,0,A
+4,8,Nottm Forest,Brighton,0,0,7,7,3,1,33.5,66.5,0,D
+4,8,Chelsea,Luton,2,0,20,7,10,2,53.3,46.7,0,H
+4,8,Fulham,Burnley,1,1,4,5,1,2,30.0,70.0,0,D
+4,8,Arsenal,Brentford,0,1,8,9,2,4,61.1,38.9,0,A
+4,8,Everton,Man United,0,0,12,10,5,3,43.5,56.5,0,D
+4,8,West Ham,Man City,0,0,5,10,2,4,30.0,70.0,0,D
+4,9,Wolves,Man United,2,2,21,5,12,1,53.0,47.0,0,D
+4,9,Brentford,Newcastle,1,0,12,11,5,5,31.2,68.8,0,H
+4,9,Aston Villa,Luton,0,0,3,1,1,0,38.2,61.8,0,D
+4,9,West Ham,Everton,0,1,1,8,0,2,30.0,70.0,0,A
+4,9,Brighton,Bournemouth,0,0,14,5,6,2,39.0,61.0,0,D
+4,9,Sheffield Utd,Chelsea,0,1,3,10,1,2,33.1,66.9,0,A
+4,9,Man City,Tottenham,0,0,17,5,9,1,48.2,51.8,0,D
+4,9,Crystal Palace,Liverpool,1,0,17,8,5,2,58.8,41.2,0,H
+4,9,Burnley,Nottm Forest,0,0,3,10,1,2,31.1,68.9,0,D
+4,9,Arsenal,Fulham,1,0,13,7,4,2,45.8,54.2,0,H
+4,10,Wolves,West Ham,1,0,18,7,8,1,49.5,50.5,0,H
+4,10,Burnley,Chelsea,0,0,7,13,3,3,30.0,70.0,0,D
+4,10,Crystal Palace,Brentford,1,1,14,8,8,2,44.6,55.4,0,D
+4,10,Bournemouth,Man City,0,0,13,6,6,2,30.0,70.0,0,D
+4,10,Newcastle,Man United,2,0,13,7,4,1,43.3,56.7,0,H
+4,10,Luton,Arsenal,0,0,7,10,2,3,41.9,58.1,0,D
+4,10,Liverpool,Aston Villa,1,0,1,7,0,2,38.9,61.1,0,H
+4,10,Sheffield Utd,Brighton,0,0,2,10,0,4,30.0,70.0,0,D
+4,10,Everton,Tottenham,1,0,15,3,7,1,57.6,42.4,0,H
+4,10,Fulham,Nottm Forest,0,1,9,3,3,1,30.0,70.0,0,A
+4,11,Burnley,Fulham,0,0,1,8,0,3,30.0,70.0,0,D
+4,11,Chelsea,Everton,1,0,10,5,3,2,63.9,36.1,0,H
+4,11,Bournemouth,West Ham,2,0,12,1,3,0,51.8,48.2,0,H
+4,11,Man United,Brighton,1,0,9,12,2,3,30.0,70.0,0,H
+4,11,Tottenham,Arsenal,1,0,9,8,2,3,54.9,45.1,1,H
+4,11,Aston Villa,Luton,0,0,8,1,4,0,30.0,70.0,0,D
+4,11,Sheffield Utd,Liverpool,0,0,6,9,1,3,30.0,70.0,0,D
+4,11,Brentford,Crystal Palace,0,1,11,4,3,1,59.6,40.4,0,A
+4,11,Newcastle,Man City,1,0,13,12,4,4,47.0,53.0,0,H
+4,11,Nottm Forest,Wolves,0,0,8,9,3,2,30.0,70.0,0,D
+4,12,Wolves,Sheffield Utd,0,0,12,3,5,1,44.7,55.3,0,D
+4,12,Nottm Forest,Newcastle,1,0,12,8,6,2,36.3,63.7,0,H
+4,12,Aston Villa,Man United,1,0,5,5,2,2,35.3,64.7,0,H
+4,12,Chelsea,Crystal Palace,2,0,19,6,6,2,61.4,38.6,0,H
+4,12,Man City,Fulham,1,0,18,1,5,0,35.0,65.0,0,H
+4,12,Bournemouth,Brentford,0,0,12,10,5,4,59.0,41.0,0,D
+4,12,Everton,Tottenham,0,0,19,5,6,1,53.3,46.7,0,D
+4,12,Brighton,West Ham,2,0,13,2,5,0,49.1,50.9,0,H
+4,12,Arsenal,Liverpool,1,0,13,9,5,3,47.1,52.9,0,H
+4,12,Luton,Burnley,1,0,9,5,3,1,37.2,62.8,0,H
+4,13,Brighton,Man United,0,0,7,9,3,2,36.4,63.6,0,D
+4,13,Tottenham,Nottm Forest,0,1,17,4,9,1,33.8,66.2,0,A
+4,13,Luton,Everton,1,0,8,14,3,3,35.8,64.2,0,H
+4,13,Brentford,West Ham,0,0,9,4,4,1,41.8,58.2,0,D
+4,13,Chelsea,Liverpool,3,0,18,8,9,3,50.0,50.0,0,H
+4,13,Fulham,Burnley,1,0,1,1,0,0,30.0,70.0,0,H
+4,13,Arsenal,Crystal Palace,0,0,9,6,5,2,39.5,60.5,0,D
+4,13,Sheffield Utd,Wolves,0,1,11,5,3,2,30.0,70.0,0,A
+4,13,Man City,Bournemouth,1,0,15,7,8,2,59.2,40.8,0,H
+4,13,Aston Villa,Newcastle,1,0,7,9,3,4,30.0,70.0,0,H
+4,14,Everton,Brentford,2,0,13,10,3,4,37.7,62.3,0,H
+4,14,Aston Villa,Newcastle,1,0,8,7,3,1,30.0,70.0,0,H
+4,14,Chelsea,Liverpool,2,0,16,7,6,2,46.9,53.1,0,H
+4,14,Tottenham,Brighton,0,0,5,6,1,2,36.7,63.3,0,D
+4,14,Crystal Palace,Bournemouth,0,1,20,9,9,2,43.6,56.4,0,A
+4,14,Fulham,Nottm Forest,1,0,4,1,2,0,30.0,70.0,0,H
+4,14,Wolves,Luton,1,0,16,5,5,1,42.5,57.5,0,H
+4,14,West Ham,Man City,0,0,8,7,3,2,30.0,70.0,0,D
+4,14,Burnley,Arsenal,0,0,5,4,1,1,30.0,70.0,0,D
+4,14,Sheffield Utd,Man United,0,2,13,7,7,3,30.0,70.0,0,A
+4,15,Tottenham,Brentford,1,0,13,8,5,2,40.0,60.0,0,H
+4,15,Newcastle,Everton,2,0,15,12,7,5,53.1,46.9,0,H
+4,15,Sheffield Utd,Burnley,0,0,8,5,3,1,30.0,70.0,0,D
+4,15,Man United,Luton,0,0,15,1,4,0,43.1,56.9,0,D
+4,15,Chelsea,Wolves,1,0,14,13,5,6,51.7,48.3,0,H
+4,15,Brighton,West Ham,1,0,8,1,3,0,59.4,40.6,0,H
+4,15,Crystal Palace,Nottm Forest,1,0,14,8,8,2,42.1,57.9,0,H
+4,15,Fulham,Bournemouth,0,0,4,4,1,1,30.0,70.0,0,D
+4,15,Aston Villa,Man City,0,0,10,10,5,4,47.1,52.9,0,D
+4,15,Liverpool,Arsenal,0,0,15,5,4,1,41.7,58.3,0,D
+4,16,Arsenal,Fulham,1,0,5,1,1,0,49.0,51.0,0,H
+4,16,Burnley,Liverpool,0,0,11,5,6,2,30.0,70.0,0,D
+4,16,West Ham,Bournemouth,0,0,1,8,0,2,30.0,70.0,0,D
+4,16,Man City,Luton,1,0,13,5,6,1,65.1,34.9,0,H
+4,16,Man United,Aston Villa,0,0,3,5,1,1,50.2,49.8,0,D
+4,16,Everton,Newcastle,1,0,14,10,7,3,51.7,48.3,0,H
+4,16,Brighton,Chelsea,0,0,18,12,10,3,34.3,65.7,0,D
+4,16,Brentford,Crystal Palace,0,0,11,4,4,1,54.2,45.8,0,D
+4,16,Tottenham,Nottm Forest,2,1,12,9,5,2,46.5,53.5,0,H
+4,16,Sheffield Utd,Wolves,0,1,5,9,1,4,37.5,62.5,0,A
+4,17,Liverpool,Wolves,0,0,14,8,6,2,38.3,61.7,0,D
+4,17,Man United,Burnley,2,0,15,5,8,2,39.6,60.4,0,H
+4,17,Tottenham,Everton,0,1,2,6,1,2,49.0,51.0,0,A
+4,17,Arsenal,Bournemouth,0,2,11,3,5,1,45.1,54.9,0,A
+4,17,West Ham,Newcastle,0,1,11,12,6,4,30.0,70.0,0,A
+4,17,Nottm Forest,Brentford,1,0,7,9,4,3,35.6,64.4,0,H
+4,17,Luton,Sheffield Utd,1,0,6,3,3,0,30.0,70.0,0,H
+4,17,Chelsea,Aston Villa,1,0,17,3,6,1,53.4,46.6,0,H
+4,17,Crystal Palace,Brighton,1,0,10,4,3,1,30.3,69.7,0,H
+4,17,Fulham,Man City,0,1,10,7,4,3,31.2,68.8,0,A
+4,18,Bournemouth,Wolves,1,0,12,4,6,1,41.3,58.7,0,H
+4,18,Man City,Burnley,3,0,21,11,6,4,45.9,54.1,0,H
+4,18,Fulham,Everton,1,0,10,7,3,3,30.0,70.0,0,H
+4,18,Man United,Newcastle,2,0,13,8,6,2,38.7,61.3,0,H
+4,18,Brighton,Chelsea,0,0,11,9,3,2,37.8,62.2,0,D
+4,18,Luton,Brentford,0,1,7,5,4,1,30.0,70.0,0,A
+4,18,Crystal Palace,Sheffield Utd,1,0,18,10,10,4,32.7,67.3,0,H
+4,18,Liverpool,Arsenal,0,1,11,10,4,4,35.2,64.8,0,A
+4,18,Tottenham,Aston Villa,0,1,12,8,4,2,43.2,56.8,0,A
+4,18,Nottm Forest,West Ham,0,0,1,7,0,2,30.0,70.0,0,D
+4,19,Wolves,Bournemouth,1,1,8,1,4,0,38.3,61.7,0,D
+4,19,Tottenham,Brighton,1,0,4,2,1,0,38.4,61.6,0,H
+4,19,Aston Villa,Sheffield Utd,0,0,11,3,4,1,39.6,60.4,0,D
+4,19,Arsenal,Luton,1,0,12,6,5,1,44.4,55.6,0,H
+4,19,West Ham,Crystal Palace,0,0,16,6,7,2,30.0,70.0,0,D
+4,19,Chelsea,Burnley,1,0,16,8,6,2,53.8,46.2,0,H
+4,19,Fulham,Everton,0,0,5,13,2,3,30.0,70.0,0,D
+4,19,Liverpool,Man City,0,0,9,8,4,3,34.3,65.7,0,D
+4,19,Man United,Brentford,0,0,14,8,4,3,44.1,55.9,0,D
+4,19,Nottm Forest,Newcastle,1,0,19,9,9,3,30.0,70.0,0,H
+4,20,Crystal Palace,Fulham,1,0,6,4,2,1,37.9,62.1,0,H
+4,20,Burnley,Nottm Forest,0,0,6,7,2,2,30.0,70.0,0,D
+4,20,Chelsea,Bournemouth,1,0,11,8,5,2,35.8,64.2,0,H
+4,20,Aston Villa,Brentford,1,0,11,4,5,1,30.4,69.6,0,H
+4,20,Man City,Man United,0,0,9,10,2,2,49.6,50.4,1,D
+4,20,West Ham,Arsenal,0,0,6,10,2,4,30.0,70.0,0,D
+4,20,Liverpool,Luton,1,2,10,4,5,1,30.0,70.0,0,A
+4,20,Everton,Newcastle,1,0,7,6,4,2,41.9,58.1,0,H
+4,20,Brighton,Tottenham,0,0,9,7,4,3,43.0,57.0,0,D
+4,20,Wolves,Sheffield Utd,1,0,17,6,10,2,53.8,46.2,0,H
+4,21,Man City,Fulham,2,0,18,4,8,1,59.8,40.2,0,H
+4,21,Man United,Everton,0,0,13,12,6,3,39.6,60.4,0,D
+4,21,Liverpool,Nottm Forest,0,1,7,4,2,1,31.8,68.2,0,A
+4,21,Bournemouth,Sheffield Utd,1,0,9,1,3,0,41.1,58.9,0,H
+4,21,Crystal Palace,Aston Villa,2,0,19,3,7,0,43.9,56.1,0,H
+4,21,Newcastle,Tottenham,0,0,16,9,5,3,50.9,49.1,0,D
+4,21,Brentford,Brighton,0,0,14,1,4,0,38.3,61.7,0,D
+4,21,West Ham,Wolves,0,1,9,9,4,2,30.0,70.0,0,A
+4,21,Chelsea,Arsenal,2,2,17,9,6,3,54.5,45.5,1,D
+4,21,Burnley,Luton,0,0,8,5,4,2,30.0,70.0,0,D
+4,22,Man City,Arsenal,1,0,16,4,5,1,45.3,54.7,0,H
+4,22,Crystal Palace,Burnley,1,0,17,6,5,2,43.7,56.3,0,H
+4,22,Liverpool,Man United,2,0,7,3,2,1,30.0,70.0,0,H
+4,22,Aston Villa,Chelsea,1,2,9,14,4,5,36.2,63.8,0,A
+4,22,Brentford,Newcastle,1,1,12,12,5,5,51.2,48.8,0,D
+4,22,Luton,Sheffield Utd,0,0,8,10,2,2,30.0,70.0,0,D
+4,22,Brighton,Nottm Forest,1,1,12,9,5,3,38.5,61.5,0,D
+4,22,Tottenham,Everton,0,0,8,4,3,1,37.7,62.3,0,D
+4,22,Wolves,Fulham,2,0,14,5,4,1,54.7,45.3,0,H
+4,22,Bournemouth,West Ham,0,0,7,1,2,0,37.7,62.3,0,D
+4,23,Luton,Brighton,0,0,7,6,2,2,30.0,70.0,0,D
+4,23,Brentford,Everton,0,0,13,6,5,1,52.3,47.7,0,D
+4,23,Man City,Burnley,1,0,9,4,3,1,63.5,36.5,0,H
+4,23,Arsenal,Chelsea,1,0,13,9,4,4,38.1,61.9,1,H
+4,23,Crystal Palace,Man United,0,0,12,12,4,4,49.3,50.7,0,D
+4,23,Tottenham,Liverpool,0,1,17,7,9,3,33.0,67.0,0,A
+4,23,Fulham,West Ham,0,0,7,1,3,0,30.0,70.0,0,D
+4,23,Sheffield Utd,Wolves,0,1,6,10,2,3,36.5,63.5,0,A
+4,23,Bournemouth,Newcastle,0,0,9,7,3,3,51.2,48.8,0,D
+4,23,Nottm Forest,Aston Villa,1,0,1,6,0,2,40.2,59.8,0,H
+4,24,Luton,Wolves,1,1,7,7,2,2,35.7,64.3,0,D
+4,24,Newcastle,Nottm Forest,1,0,10,6,5,2,50.7,49.3,0,H
+4,24,Tottenham,Brighton,0,0,9,10,2,2,38.8,61.2,0,D
+4,24,Everton,West Ham,2,0,6,4,3,1,36.3,63.7,0,H
+4,24,Fulham,Brentford,0,1,8,7,3,3,30.0,70.0,0,A
+4,24,Arsenal,Man United,2,0,12,13,4,5,45.6,54.4,0,H
+4,24,Sheffield Utd,Man City,1,1,3,14,1,3,30.0,70.0,0,D
+4,24,Aston Villa,Crystal Palace,0,2,10,13,3,3,31.1,68.9,0,A
+4,24,Chelsea,Liverpool,0,0,19,6,8,1,65.2,34.8,0,D
+4,24,Bournemouth,Burnley,0,0,15,2,5,0,39.4,60.6,0,D
+4,25,Everton,Aston Villa,1,0,15,6,6,2,48.8,51.2,0,H
+4,25,Man City,Brentford,2,0,15,4,8,1,44.9,55.1,0,H
+4,25,Burnley,Sheffield Utd,0,0,11,9,4,4,30.0,70.0,0,D
+4,25,Chelsea,Man United,1,0,12,7,4,2,50.0,50.0,0,H
+4,25,Tottenham,Newcastle,1,0,14,5,6,1,51.6,48.4,0,H
+4,25,Bournemouth,Brighton,0,0,12,9,5,3,41.5,58.5,0,D
+4,25,Fulham,Liverpool,1,0,13,5,6,1,30.0,70.0,0,H
+4,25,Crystal Palace,Wolves,1,0,16,5,8,2,50.1,49.9,0,H
+4,25,Arsenal,Luton,1,0,16,5,8,2,36.4,63.6,0,H
+4,25,West Ham,Nottm Forest,0,0,8,7,4,3,33.1,66.9,0,D
+4,26,Brighton,Arsenal,1,1,13,14,3,6,46.0,54.0,0,D
+4,26,West Ham,Man United,0,2,8,12,4,4,30.0,70.0,0,A
+4,26,Burnley,Chelsea,1,1,4,7,1,2,30.0,70.0,0,D
+4,26,Bournemouth,Everton,0,0,11,15,5,6,30.0,70.0,0,D
+4,26,Man City,Liverpool,1,0,15,12,8,3,48.9,51.1,0,H
+4,26,Luton,Nottm Forest,0,0,1,3,0,1,42.3,57.7,0,D
+4,26,Aston Villa,Crystal Palace,0,0,7,7,3,1,34.8,65.2,0,D
+4,26,Brentford,Newcastle,1,1,11,3,5,1,50.5,49.5,0,D
+4,26,Wolves,Fulham,0,0,17,1,8,0,45.7,54.3,0,D
+4,26,Sheffield Utd,Tottenham,1,0,6,6,2,2,32.3,67.7,0,H
+4,27,Everton,Bournemouth,0,0,19,6,6,1,46.3,53.7,0,D
+4,27,Luton,Burnley,0,0,3,8,1,2,41.0,59.0,0,D
+4,27,Chelsea,Brentford,2,0,23,9,12,2,69.4,30.6,0,H
+4,27,Man United,Aston Villa,1,0,3,11,0,4,43.8,56.2,0,H
+4,27,Liverpool,Fulham,1,1,14,7,4,2,30.8,69.2,0,D
+4,27,Man City,Arsenal,1,0,11,6,4,1,46.4,53.6,0,H
+4,27,West Ham,Crystal Palace,0,1,6,8,1,2,30.0,70.0,0,A
+4,27,Brighton,Nottm Forest,1,0,12,8,6,2,46.2,53.8,0,H
+4,27,Sheffield Utd,Tottenham,1,0,10,8,3,3,30.0,70.0,0,H
+4,27,Wolves,Newcastle,0,1,15,3,7,1,49.7,50.3,0,A
+4,28,Aston Villa,Bournemouth,0,1,9,14,3,4,31.4,68.6,0,A
+4,28,Brentford,Everton,0,0,15,12,6,5,59.5,40.5,0,D
+4,28,Tottenham,Man City,1,1,10,9,4,3,49.9,50.1,0,D
+4,28,Arsenal,Man United,1,0,18,3,8,1,36.4,63.6,0,H
+4,28,Luton,Liverpool,1,0,8,1,4,0,43.8,56.2,0,H
+4,28,Nottm Forest,West Ham,1,0,18,5,8,1,40.5,59.5,0,H
+4,28,Fulham,Crystal Palace,0,1,8,9,3,3,30.0,70.0,0,A
+4,28,Burnley,Newcastle,0,0,4,8,1,3,30.0,70.0,0,D
+4,28,Wolves,Brighton,1,0,15,8,7,2,53.1,46.9,0,H
+4,28,Sheffield Utd,Chelsea,0,1,7,10,4,3,35.2,64.8,0,A
+4,29,Chelsea,Man United,1,0,6,6,3,1,58.0,42.0,0,H
+4,29,Brentford,Brighton,2,1,6,11,2,3,52.9,47.1,0,H
+4,29,West Ham,Sheffield Utd,0,0,3,1,1,0,30.0,70.0,0,D
+4,29,Liverpool,Arsenal,0,1,6,12,2,5,41.6,58.4,0,A
+4,29,Aston Villa,Man City,1,0,10,3,4,0,30.0,70.0,0,H
+4,29,Nottm Forest,Everton,0,0,6,5,1,1,30.1,69.9,0,D
+4,29,Bournemouth,Crystal Palace,1,0,14,11,6,3,35.6,64.4,0,H
+4,29,Burnley,Tottenham,0,0,4,6,1,2,30.0,70.0,0,D
+4,29,Luton,Newcastle,0,0,7,6,4,2,30.0,70.0,0,D
+4,29,Fulham,Wolves,0,0,5,9,2,4,30.0,70.0,0,D
+4,30,Everton,Arsenal,1,0,15,5,6,1,56.6,43.4,0,H
+4,30,Tottenham,Chelsea,1,0,15,8,4,2,34.2,65.8,1,H
+4,30,Luton,Nottm Forest,1,0,12,5,5,2,39.0,61.0,0,H
+4,30,Wolves,Brentford,0,0,12,6,5,2,51.2,48.8,0,D
+4,30,Burnley,West Ham,0,0,6,2,3,0,30.0,70.0,0,D
+4,30,Newcastle,Sheffield Utd,2,0,15,1,5,0,64.6,35.4,0,H
+4,30,Liverpool,Fulham,1,0,9,10,5,3,34.7,65.3,0,H
+4,30,Man United,Brighton,1,1,11,16,3,7,57.2,42.8,0,D
+4,30,Bournemouth,Crystal Palace,0,0,13,9,7,4,49.0,51.0,0,D
+4,30,Man City,Aston Villa,1,1,16,10,9,3,50.3,49.7,0,D
+4,31,Newcastle,Brighton,0,0,10,10,3,3,51.6,48.4,0,D
+4,31,Bournemouth,Everton,1,1,17,8,7,3,42.1,57.9,0,D
+4,31,Tottenham,Chelsea,0,1,11,7,4,3,39.5,60.5,1,A
+4,31,Burnley,Man City,0,2,11,12,4,5,30.0,70.0,0,A
+4,31,Arsenal,Wolves,0,0,9,9,3,3,43.1,56.9,0,D
+4,31,Liverpool,Aston Villa,1,1,14,12,8,5,42.4,57.6,0,D
+4,31,Sheffield Utd,West Ham,2,0,8,1,3,0,30.0,70.0,0,H
+4,31,Crystal Palace,Nottm Forest,1,0,13,9,5,4,48.2,51.8,0,H
+4,31,Luton,Brentford,0,0,10,13,5,4,30.0,70.0,0,D
+4,31,Man United,Fulham,1,0,11,13,4,5,52.6,47.4,0,H
+4,32,Liverpool,Aston Villa,0,0,9,7,3,3,30.0,70.0,0,D
+4,32,Newcastle,Bournemouth,1,0,17,10,7,4,43.2,56.8,0,H
+4,32,Wolves,Man United,1,0,16,9,5,4,52.9,47.1,0,H
+4,32,Man City,Chelsea,0,1,16,11,5,4,49.9,50.1,0,A
+4,32,Everton,Sheffield Utd,2,0,8,5,4,1,51.0,49.0,0,H
+4,32,Fulham,Crystal Palace,0,0,8,10,3,4,30.0,70.0,0,D
+4,32,Brentford,West Ham,1,0,8,1,4,0,44.8,55.2,0,H
+4,32,Nottm Forest,Burnley,0,0,9,2,4,0,41.3,58.7,0,D
+4,32,Brighton,Arsenal,0,0,17,9,7,2,40.3,59.7,0,D
+4,32,Luton,Tottenham,1,0,6,10,2,3,30.0,70.0,0,H
+4,33,Man United,West Ham,1,0,19,10,6,3,41.3,58.7,0,H
+4,33,Arsenal,Newcastle,1,0,17,10,8,3,51.4,48.6,0,H
+4,33,Chelsea,Fulham,2,0,16,8,6,2,52.5,47.5,0,H
+4,33,Sheffield Utd,Brighton,0,0,13,2,4,0,33.7,66.3,0,D
+4,33,Crystal Palace,Nottm Forest,0,0,15,6,5,2,58.3,41.7,0,D
+4,33,Wolves,Burnley,2,0,16,1,5,0,60.6,39.4,0,H
+4,33,Brentford,Luton,1,1,13,8,5,3,57.0,43.0,0,D
+4,33,Tottenham,Bournemouth,0,0,10,10,3,2,41.3,58.7,0,D
+4,33,Aston Villa,Everton,0,1,2,13,0,3,40.3,59.7,0,A
+4,33,Liverpool,Man City,0,0,6,8,1,2,47.7,52.3,0,D
+4,34,Newcastle,Chelsea,0,1,14,12,6,4,49.3,50.7,0,A
+4,34,Fulham,Wolves,0,0,1,13,0,6,30.0,70.0,0,D
+4,34,Man United,Liverpool,0,0,12,1,4,0,42.4,57.6,0,D
+4,34,Nottm Forest,Crystal Palace,0,0,5,9,2,2,30.0,70.0,0,D
+4,34,Aston Villa,Tottenham,0,0,6,6,3,2,32.6,67.4,0,D
+4,34,West Ham,Burnley,0,0,5,1,2,0,32.2,67.8,0,D
+4,34,Everton,Brentford,1,0,10,6,3,2,58.1,41.9,0,H
+4,34,Man City,Luton,2,0,9,2,4,0,55.8,44.2,0,H
+4,34,Brighton,Arsenal,1,0,12,11,6,5,41.5,58.5,0,H
+4,34,Bournemouth,Sheffield Utd,1,0,12,6,4,2,43.4,56.6,0,H
+4,35,Aston Villa,Brentford,0,1,15,14,7,5,39.7,60.3,0,A
+4,35,Everton,Sheffield Utd,1,0,12,3,5,1,58.2,41.8,0,H
+4,35,Bournemouth,Chelsea,0,1,9,12,4,4,46.8,53.2,0,A
+4,35,Luton,Wolves,0,1,14,8,5,3,31.7,68.3,0,A
+4,35,Liverpool,Crystal Palace,1,0,9,6,3,1,39.3,60.7,0,H
+4,35,Tottenham,Brighton,1,0,10,6,4,1,39.4,60.6,0,H
+4,35,Man City,Burnley,2,0,16,4,6,1,41.6,58.4,0,H
+4,35,Newcastle,Fulham,1,0,14,8,6,2,43.4,56.6,0,H
+4,35,West Ham,Man United,0,0,1,6,0,2,30.0,70.0,0,D
+4,35,Nottm Forest,Arsenal,0,0,3,6,1,1,37.1,62.9,0,D
+4,36,Bournemouth,Sheffield Utd,1,0,13,4,7,1,42.5,57.5,0,H
+4,36,Brentford,Brighton,0,0,14,13,7,3,50.8,49.2,0,D
+4,36,Everton,Aston Villa,1,0,12,1,6,0,52.1,47.9,0,H
+4,36,Chelsea,Man United,1,0,17,9,6,2,50.1,49.9,0,H
+4,36,Liverpool,Burnley,2,0,8,3,3,1,34.0,66.0,0,H
+4,36,Newcastle,Crystal Palace,1,0,13,15,6,6,38.8,61.2,0,H
+4,36,Tottenham,West Ham,0,0,15,1,5,0,38.4,61.6,0,D
+4,36,Arsenal,Fulham,1,0,17,1,6,0,56.1,43.9,0,H
+4,36,Nottm Forest,Luton,1,0,8,1,3,0,30.0,70.0,0,H
+4,36,Man City,Wolves,1,1,22,7,9,2,45.4,54.6,0,D
+4,37,Crystal Palace,Arsenal,0,1,11,4,3,1,36.9,63.1,0,A
+4,37,Brighton,Bournemouth,1,0,9,10,2,4,37.4,62.6,0,H
+4,37,Wolves,Aston Villa,1,0,7,3,3,1,50.1,49.9,0,H
+4,37,Brentford,Liverpool,1,1,13,6,5,2,45.2,54.8,0,D
+4,37,Fulham,Man United,0,0,1,7,0,2,30.0,70.0,0,D
+4,37,Sheffield Utd,Chelsea,0,1,9,7,3,2,32.4,67.6,0,A
+4,37,Man City,Tottenham,0,0,22,3,12,1,53.6,46.4,0,D
+4,37,Luton,West Ham,1,0,8,1,3,0,35.1,64.9,0,H
+4,37,Everton,Newcastle,1,0,17,4,8,1,40.3,59.7,0,H
+4,37,Nottm Forest,Burnley,0,0,9,6,5,2,30.0,70.0,0,D
+4,38,Luton,Brighton,0,1,4,7,2,1,32.9,67.1,0,A
+4,38,Fulham,Bournemouth,0,0,5,13,2,5,30.0,70.0,0,D
+4,38,West Ham,Aston Villa,0,0,6,9,2,3,30.0,70.0,0,D
+4,38,Crystal Palace,Chelsea,0,0,14,10,4,4,41.5,58.5,0,D
+4,38,Everton,Nottm Forest,1,0,12,4,5,1,46.4,53.6,0,H
+4,38,Man City,Liverpool,1,1,10,5,3,1,49.1,50.9,0,D
+4,38,Newcastle,Arsenal,1,1,22,11,8,4,49.4,50.6,0,D
+4,38,Sheffield Utd,Brentford,0,1,10,6,4,2,30.0,70.0,0,A
+4,38,Burnley,Man United,0,0,1,10,0,2,30.0,70.0,0,D
+4,38,Tottenham,Wolves,3,1,12,13,6,4,32.6,67.4,0,H
+5,1,Crystal Palace,Arsenal,0,1,12,8,5,2,38.1,61.9,0,A
+5,1,Man City,Luton,0,0,13,11,5,3,47.8,52.2,0,D
+5,1,Chelsea,Brighton,1,0,15,9,8,3,48.5,51.5,0,H
+5,1,Liverpool,Wolves,0,1,12,12,4,4,30.0,70.0,0,A
+5,1,Man United,Aston Villa,0,0,15,12,8,4,37.2,62.8,0,D
+5,1,Burnley,Bournemouth,0,1,4,8,1,3,30.0,70.0,0,A
+5,1,Everton,Newcastle,0,1,5,17,2,6,41.7,58.3,0,A
+5,1,Nottm Forest,West Ham,0,0,10,6,3,1,30.0,70.0,0,D
+5,1,Sheffield Utd,Fulham,0,0,11,3,4,1,39.0,61.0,0,D
+5,1,Tottenham,Brentford,1,0,11,12,6,5,31.0,69.0,0,H
+5,2,Wolves,Brentford,1,0,16,11,8,4,48.9,51.1,0,H
+5,2,Man City,Luton,1,0,9,10,4,3,36.3,63.7,0,H
+5,2,Chelsea,West Ham,1,0,13,1,5,0,59.7,40.3,0,H
+5,2,Fulham,Tottenham,2,2,9,9,4,3,30.0,70.0,0,D
+5,2,Burnley,Everton,0,0,10,6,5,2,30.0,70.0,0,D
+5,2,Sheffield Utd,Newcastle,0,0,7,10,2,3,30.0,70.0,0,D
+5,2,Nottm Forest,Liverpool,0,0,10,6,3,2,45.8,54.2,0,D
+5,2,Man United,Aston Villa,2,0,16,3,8,0,37.3,62.7,0,H
+5,2,Arsenal,Brighton,1,0,13,11,4,4,39.8,60.2,0,H
+5,2,Bournemouth,Crystal Palace,0,1,11,8,3,2,55.2,44.8,0,A
+5,3,Arsenal,Aston Villa,2,0,24,1,7,0,44.8,55.2,0,H
+5,3,Man United,Everton,0,0,14,6,8,1,47.2,52.8,0,D
+5,3,Liverpool,Brentford,1,0,11,11,3,4,30.0,70.0,0,H
+5,3,Wolves,Burnley,1,0,21,1,12,0,40.0,60.0,0,H
+5,3,Sheffield Utd,Chelsea,0,0,12,13,6,6,40.2,59.8,0,D
+5,3,Luton,Tottenham,0,0,11,10,5,4,43.4,56.6,0,D
+5,3,Man City,West Ham,2,0,16,3,7,1,60.6,39.4,0,H
+5,3,Newcastle,Nottm Forest,2,0,17,3,8,1,47.4,52.6,0,H
+5,3,Crystal Palace,Bournemouth,1,0,13,5,7,1,36.8,63.2,0,H
+5,3,Brighton,Fulham,1,0,13,4,5,1,46.8,53.2,0,H
+5,4,Fulham,Brighton,1,0,8,5,4,1,30.0,70.0,0,H
+5,4,Brentford,Man United,1,0,15,5,8,2,49.0,51.0,0,H
+5,4,Everton,Luton,2,0,17,8,8,2,41.9,58.1,0,H
+5,4,Arsenal,Bournemouth,1,0,13,7,7,3,40.7,59.3,0,H
+5,4,Wolves,Newcastle,1,0,15,5,5,1,35.0,65.0,0,H
+5,4,Man City,Sheffield Utd,2,1,9,11,3,4,47.1,52.9,0,H
+5,4,West Ham,Tottenham,0,3,11,10,3,4,30.0,70.0,0,A
+5,4,Chelsea,Liverpool,1,0,16,6,6,1,48.1,51.9,0,H
+5,4,Aston Villa,Burnley,1,0,9,5,5,2,35.9,64.1,0,H
+5,4,Crystal Palace,Nottm Forest,0,0,13,6,4,1,46.7,53.3,0,D
+5,5,Chelsea,Nottm Forest,0,1,14,2,7,0,49.7,50.3,0,A
+5,5,Aston Villa,Crystal Palace,0,0,8,5,3,1,41.5,58.5,0,D
+5,5,Liverpool,Newcastle,1,0,12,8,6,2,30.0,70.0,0,H
+5,5,Wolves,Sheffield Utd,2,0,19,10,10,4,54.9,45.1,0,H
+5,5,Man City,Tottenham,1,0,10,1,3,0,49.7,50.3,0,H
+5,5,Brighton,Burnley,0,0,15,3,5,1,30.9,69.1,0,D
+5,5,Bournemouth,Arsenal,1,0,17,13,5,5,51.3,48.7,0,H
+5,5,West Ham,Fulham,0,1,6,11,2,5,30.0,70.0,0,A
+5,5,Man United,Luton,2,0,15,7,7,3,56.4,43.6,0,H
+5,5,Everton,Brentford,0,0,14,14,7,4,40.8,59.2,0,D
+5,6,Everton,Newcastle,1,1,14,11,7,4,49.5,50.5,0,D
+5,6,Burnley,Man City,0,1,4,6,2,1,30.0,70.0,0,A
+5,6,West Ham,Chelsea,0,1,5,9,1,3,30.0,70.0,0,A
+5,6,Luton,Brighton,0,0,15,6,7,1,30.0,70.0,0,D
+5,6,Nottm Forest,Liverpool,0,0,13,9,6,3,38.3,61.7,0,D
+5,6,Aston Villa,Man United,0,1,11,7,6,3,46.4,53.6,0,A
+5,6,Fulham,Sheffield Utd,0,0,14,7,5,1,30.0,70.0,0,D
+5,6,Crystal Palace,Bournemouth,1,0,15,3,6,0,45.7,54.3,0,H
+5,6,Arsenal,Wolves,1,0,15,14,7,3,49.7,50.3,0,H
+5,6,Brentford,Tottenham,0,0,22,9,11,3,57.3,42.7,0,D
+5,7,Liverpool,Everton,1,0,10,10,3,3,36.0,64.0,1,H
+5,7,Sheffield Utd,Luton,1,0,7,2,2,0,30.0,70.0,0,H
+5,7,West Ham,Brentford,0,0,8,14,2,5,35.9,64.1,0,D
+5,7,Crystal Palace,Man United,1,0,10,7,4,3,35.9,64.1,0,H
+5,7,Chelsea,Wolves,1,0,21,10,8,4,55.1,44.9,0,H
+5,7,Fulham,Nottm Forest,0,1,13,6,5,1,30.0,70.0,0,A
+5,7,Aston Villa,Newcastle,0,0,12,4,5,1,32.4,67.6,0,D
+5,7,Arsenal,Man City,1,0,18,8,8,3,58.1,41.9,0,H
+5,7,Bournemouth,Burnley,1,1,12,3,6,0,31.1,68.9,0,D
+5,7,Tottenham,Brighton,1,0,14,8,6,2,30.0,70.0,0,H
+5,8,Tottenham,Brighton,0,0,12,2,5,0,50.6,49.4,0,D
+5,8,Wolves,Crystal Palace,1,1,15,7,8,1,57.4,42.6,0,D
+5,8,Luton,Arsenal,0,1,1,9,0,4,30.0,70.0,0,A
+5,8,Chelsea,Nottm Forest,2,0,17,4,7,1,48.2,51.8,0,H
+5,8,Sheffield Utd,Man City,0,0,12,9,6,3,30.0,70.0,0,D
+5,8,Fulham,Liverpool,0,0,5,1,1,0,30.9,69.1,0,D
+5,8,Aston Villa,Bournemouth,1,0,9,3,5,1,30.0,70.0,0,H
+5,8,Brentford,West Ham,2,0,16,1,7,0,53.5,46.5,0,H
+5,8,Burnley,Newcastle,0,1,4,12,2,5,30.0,70.0,0,A
+5,8,Man United,Everton,0,0,15,9,7,3,45.5,54.5,0,D
+5,9,Brentford,Fulham,1,0,11,3,5,1,46.9,53.1,0,H
+5,9,Newcastle,Everton,0,0,17,13,8,5,50.3,49.7,0,D
+5,9,Chelsea,Man City,1,0,20,12,11,5,56.8,43.2,0,H
+5,9,Luton,West Ham,1,1,15,2,6,0,30.0,70.0,0,D
+5,9,Aston Villa,Wolves,0,1,9,14,4,5,30.0,70.0,0,A
+5,9,Brighton,Nottm Forest,1,1,12,11,5,2,40.0,60.0,0,D
+5,9,Burnley,Sheffield Utd,1,1,10,5,5,2,30.0,70.0,0,D
+5,9,Man United,Arsenal,0,0,9,8,4,2,60.6,39.4,0,D
+5,9,Crystal Palace,Tottenham,1,1,11,12,4,4,48.1,51.9,0,D
+5,9,Liverpool,Bournemouth,0,0,14,10,4,3,48.1,51.9,0,D
+5,10,Sheffield Utd,Arsenal,1,2,4,12,1,5,30.0,70.0,0,A
+5,10,Tottenham,Liverpool,0,0,10,7,4,2,40.9,59.1,0,D
+5,10,Chelsea,Newcastle,1,0,20,10,6,3,51.2,48.8,0,H
+5,10,Nottm Forest,Aston Villa,0,0,7,3,2,1,30.0,70.0,0,D
+5,10,Luton,Brentford,0,0,13,5,4,2,36.9,63.1,0,D
+5,10,Burnley,Man City,0,0,4,14,2,3,30.0,70.0,0,D
+5,10,Man United,Fulham,1,0,9,4,3,1,38.9,61.1,0,H
+5,10,Everton,Wolves,3,0,17,10,5,2,46.3,53.7,0,H
+5,10,Brighton,Bournemouth,2,0,17,10,6,2,42.7,57.3,0,H
+5,10,Crystal Palace,West Ham,2,0,13,2,7,0,61.3,38.7,0,H
+5,11,Sheffield Utd,Wolves,0,1,10,10,5,3,30.0,70.0,0,A
+5,11,West Ham,Crystal Palace,0,2,8,6,4,2,32.5,67.5,0,A
+5,11,Liverpool,Brentford,0,0,6,9,2,3,30.0,70.0,0,D
+5,11,Newcastle,Everton,1,0,10,7,4,3,46.1,53.9,0,H
+5,11,Fulham,Nottm Forest,0,0,4,7,1,2,30.0,70.0,0,D
+5,11,Tottenham,Burnley,0,0,17,5,9,2,32.1,67.9,0,D
+5,11,Bournemouth,Arsenal,0,1,16,6,5,2,44.3,55.7,0,A
+5,11,Aston Villa,Chelsea,0,1,3,8,0,3,36.2,63.8,0,A
+5,11,Brighton,Man United,0,0,13,9,6,3,53.0,47.0,0,D
+5,11,Man City,Luton,0,0,18,5,8,1,55.2,44.8,0,D
+5,12,Chelsea,Tottenham,1,0,17,13,7,6,59.5,40.5,1,H
+5,12,Arsenal,Brighton,2,0,14,13,7,5,41.2,58.8,0,H
+5,12,Brentford,Everton,2,0,20,12,11,5,49.3,50.7,0,H
+5,12,Sheffield Utd,Liverpool,0,1,9,5,3,2,40.0,60.0,0,A
+5,12,Man City,Crystal Palace,1,1,16,12,8,5,54.2,45.8,0,D
+5,12,Nottm Forest,Fulham,2,0,11,3,3,1,30.0,70.0,0,H
+5,12,Man United,Newcastle,1,0,13,10,4,3,45.0,55.0,0,H
+5,12,Aston Villa,Wolves,0,0,11,2,6,0,30.0,70.0,0,D
+5,12,Bournemouth,Luton,0,0,13,3,6,1,44.0,56.0,0,D
+5,12,West Ham,Burnley,0,1,7,12,2,3,30.0,70.0,0,A
+5,13,Bournemouth,Nottm Forest,1,0,19,6,10,1,51.1,48.9,0,H
+5,13,Man United,Wolves,0,0,11,4,3,1,37.9,62.1,0,D
+5,13,Tottenham,Sheffield Utd,0,0,20,2,6,0,32.8,67.2,0,D
+5,13,Arsenal,Liverpool,0,0,15,7,5,2,51.2,48.8,0,D
+5,13,Chelsea,West Ham,3,0,15,4,7,1,48.2,51.8,0,H
+5,13,Aston Villa,Fulham,1,0,8,16,4,6,32.0,68.0,0,H
+5,13,Brentford,Brighton,0,0,15,6,8,2,33.0,67.0,0,D
+5,13,Everton,Man City,2,1,14,16,5,6,38.5,61.5,0,H
+5,13,Luton,Newcastle,0,1,9,12,4,3,30.0,70.0,0,A
+5,13,Burnley,Crystal Palace,0,0,1,12,0,5,30.0,70.0,0,D
+5,14,Arsenal,Everton,0,1,20,13,11,6,52.2,47.8,0,A
+5,14,West Ham,Fulham,1,0,4,3,2,1,30.0,70.0,0,H
+5,14,Liverpool,Burnley,1,0,10,1,4,0,32.8,67.2,0,H
+5,14,Brentford,Aston Villa,1,0,18,10,10,4,47.5,52.5,0,H
+5,14,Wolves,Man City,0,0,8,14,3,5,50.9,49.1,0,D
+5,14,Brighton,Man United,3,0,12,4,4,1,41.0,59.0,0,H
+5,14,Bournemouth,Newcastle,0,0,13,14,7,4,41.9,58.1,0,D
+5,14,Chelsea,Nottm Forest,2,1,18,8,6,3,52.1,47.9,0,H
+5,14,Tottenham,Sheffield Utd,1,1,14,6,7,2,30.0,70.0,0,D
+5,14,Crystal Palace,Luton,1,1,19,4,6,1,50.1,49.9,0,D
+5,15,Chelsea,Man City,1,0,17,2,7,0,57.8,42.2,0,H
+5,15,Aston Villa,Sheffield Utd,0,0,9,3,2,1,30.0,70.0,0,D
+5,15,Bournemouth,Arsenal,0,1,6,9,3,2,38.3,61.7,0,A
+5,15,Fulham,Luton,0,0,6,2,2,0,30.0,70.0,0,D
+5,15,Crystal Palace,Brentford,1,1,13,11,6,4,42.3,57.7,0,D
+5,15,Burnley,West Ham,0,0,5,4,2,1,30.0,70.0,0,D
+5,15,Tottenham,Liverpool,0,0,9,7,3,1,30.0,70.0,0,D
+5,15,Nottm Forest,Man United,2,1,11,7,6,2,30.0,70.0,0,H
+5,15,Everton,Brighton,1,1,12,13,6,3,44.7,55.3,0,D
+5,15,Newcastle,Wolves,2,1,22,14,12,5,58.4,41.6,0,H
+5,16,Liverpool,Man United,0,1,5,6,2,1,37.1,62.9,0,A
+5,16,Everton,Brighton,1,0,12,3,5,1,55.0,45.0,0,H
+5,16,Aston Villa,Arsenal,0,0,9,16,4,5,43.0,57.0,0,D
+5,16,Man City,Fulham,2,0,17,1,5,0,49.2,50.8,0,H
+5,16,Wolves,Newcastle,0,1,14,7,6,2,52.8,47.2,0,A
+5,16,Brentford,West Ham,0,0,10,8,4,2,49.6,50.4,0,D
+5,16,Nottm Forest,Crystal Palace,2,1,16,6,8,2,43.2,56.8,0,H
+5,16,Chelsea,Bournemouth,2,1,16,9,8,3,56.0,44.0,0,H
+5,16,Luton,Burnley,0,1,9,2,4,0,32.7,67.3,0,A
+5,16,Sheffield Utd,Tottenham,0,0,9,5,3,1,30.0,70.0,0,D
+5,17,Luton,Liverpool,0,0,5,6,2,2,35.5,64.5,0,D
+5,17,Fulham,Brentford,0,0,8,12,4,4,30.0,70.0,0,D
+5,17,Man United,Aston Villa,0,0,6,13,2,4,45.2,54.8,0,D
+5,17,Nottm Forest,Crystal Palace,0,0,4,6,1,1,30.0,70.0,0,D
+5,17,Sheffield Utd,Tottenham,0,0,10,5,4,1,30.0,70.0,0,D
+5,17,Man City,Chelsea,2,1,18,6,7,2,57.6,42.4,0,H
+5,17,Newcastle,West Ham,2,0,11,5,4,1,43.9,56.1,0,H
+5,17,Wolves,Arsenal,1,0,11,7,4,2,45.3,54.7,0,H
+5,17,Burnley,Everton,0,0,2,13,0,5,30.0,70.0,0,D
+5,17,Bournemouth,Brighton,2,1,9,5,3,2,36.4,63.6,0,H
+5,18,Arsenal,West Ham,1,0,8,3,2,1,46.1,53.9,0,H
+5,18,Sheffield Utd,Everton,0,0,8,6,4,1,31.0,69.0,0,D
+5,18,Newcastle,Man United,0,0,12,4,5,1,44.2,55.8,0,D
+5,18,Burnley,Chelsea,1,2,3,6,1,1,30.0,70.0,0,A
+5,18,Brentford,Bournemouth,0,0,9,7,4,2,49.1,50.9,0,D
+5,18,Nottm Forest,Tottenham,0,0,9,4,3,1,39.0,61.0,0,D
+5,18,Man City,Liverpool,2,1,16,9,6,3,37.2,62.8,0,H
+5,18,Wolves,Luton,2,0,10,9,4,3,47.5,52.5,0,H
+5,18,Fulham,Crystal Palace,1,1,3,12,1,3,30.0,70.0,0,D
+5,18,Brighton,Aston Villa,1,0,14,4,7,1,49.8,50.2,0,H
+5,19,Bournemouth,Luton,1,0,12,7,5,3,30.0,70.0,0,H
+5,19,Fulham,Brighton,0,0,2,8,0,2,30.0,70.0,0,D
+5,19,Nottm Forest,West Ham,0,0,5,2,2,0,31.4,68.6,0,D
+5,19,Newcastle,Aston Villa,2,0,20,11,9,3,43.5,56.5,0,H
+5,19,Sheffield Utd,Tottenham,0,0,10,10,5,4,30.0,70.0,0,D
+5,19,Everton,Liverpool,1,0,14,7,6,2,49.6,50.4,1,H
+5,19,Man City,Arsenal,2,0,18,5,10,2,45.4,54.6,0,H
+5,19,Crystal Palace,Brentford,0,0,8,1,3,0,49.2,50.8,0,D
+5,19,Burnley,Man United,0,0,9,9,3,4,30.0,70.0,0,D
+5,19,Wolves,Chelsea,2,1,16,12,6,5,54.0,46.0,0,H
+5,20,Man City,Luton,0,0,15,4,6,1,60.2,39.8,0,D
+5,20,Fulham,Crystal Palace,0,2,9,10,3,3,30.0,70.0,0,A
+5,20,Chelsea,Liverpool,0,0,9,4,4,1,53.8,46.2,0,D
+5,20,Bournemouth,Brentford,0,0,15,12,5,4,39.2,60.8,0,D
+5,20,Brighton,Man United,0,0,17,6,10,2,52.0,48.0,0,D
+5,20,Everton,West Ham,4,0,19,1,10,0,47.0,53.0,0,H
+5,20,Nottm Forest,Burnley,0,0,9,4,4,1,33.8,66.2,0,D
+5,20,Wolves,Aston Villa,1,0,14,7,8,3,53.1,46.9,0,H
+5,20,Sheffield Utd,Arsenal,0,0,11,3,5,1,30.0,70.0,0,D
+5,20,Tottenham,Newcastle,0,0,16,8,7,3,39.2,60.8,0,D
+5,21,Aston Villa,Newcastle,1,0,13,4,6,1,31.6,68.4,0,H
+5,21,Everton,Man City,0,0,11,2,5,0,47.9,52.1,0,D
+5,21,Brentford,Sheffield Utd,2,0,14,9,5,3,44.9,55.1,0,H
+5,21,Liverpool,Burnley,0,0,7,3,3,0,41.4,58.6,0,D
+5,21,Brighton,Man United,0,1,19,12,7,4,36.1,63.9,0,A
+5,21,West Ham,Tottenham,0,0,8,7,3,2,30.0,70.0,0,D
+5,21,Chelsea,Nottm Forest,2,0,16,10,7,3,59.1,40.9,0,H
+5,21,Fulham,Wolves,0,0,9,8,3,3,30.0,70.0,0,D
+5,21,Arsenal,Crystal Palace,1,0,12,1,4,0,48.1,51.9,0,H
+5,21,Bournemouth,Luton,0,0,9,3,3,1,36.2,63.8,0,D
+5,22,Brighton,Man City,2,0,7,11,2,4,51.2,48.8,0,H
+5,22,Aston Villa,Fulham,0,0,10,5,5,1,30.0,70.0,0,D
+5,22,Newcastle,Crystal Palace,0,1,14,8,7,3,55.7,44.3,0,A
+5,22,West Ham,Bournemouth,0,1,1,9,0,3,30.0,70.0,0,A
+5,22,Tottenham,Liverpool,2,0,1,5,0,2,31.4,68.6,0,H
+5,22,Luton,Sheffield Utd,1,0,13,2,7,0,35.0,65.0,0,H
+5,22,Arsenal,Wolves,1,0,14,4,7,1,56.3,43.7,0,H
+5,22,Burnley,Man United,0,0,7,7,2,3,30.0,70.0,0,D
+5,22,Nottm Forest,Chelsea,0,0,6,10,1,4,30.0,70.0,0,D
+5,22,Everton,Brentford,0,0,13,12,6,4,44.2,55.8,0,D
+5,23,Luton,Aston Villa,1,0,12,6,6,1,30.0,70.0,0,H
+5,23,West Ham,Tottenham,0,0,6,10,3,4,30.0,70.0,0,D
+5,23,Man United,Everton,0,0,11,16,4,6,33.6,66.4,0,D
+5,23,Crystal Palace,Bournemouth,1,1,18,5,6,2,43.4,56.6,0,D
+5,23,Newcastle,Chelsea,1,1,11,16,4,4,45.6,54.4,0,D
+5,23,Burnley,Nottm Forest,1,1,12,12,6,5,30.0,70.0,0,D
+5,23,Man City,Liverpool,1,0,13,5,6,1,55.2,44.8,0,H
+5,23,Sheffield Utd,Wolves,0,1,11,16,4,4,30.0,70.0,0,A
+5,23,Brighton,Brentford,2,0,9,1,4,0,41.8,58.2,0,H
+5,23,Arsenal,Fulham,0,0,20,6,8,1,47.8,52.2,0,D
+5,24,Wolves,Brentford,1,1,13,1,6,0,49.8,50.2,0,D
+5,24,Aston Villa,Newcastle,0,0,10,12,5,3,32.4,67.6,0,D
+5,24,Crystal Palace,Liverpool,0,0,11,7,4,2,48.0,52.0,0,D
+5,24,Luton,Bournemouth,0,0,10,3,4,1,30.0,70.0,0,D
+5,24,Sheffield Utd,Brighton,0,1,7,9,4,2,30.0,70.0,0,A
+5,24,Tottenham,Arsenal,0,0,15,19,4,7,34.3,65.7,1,D
+5,24,Nottm Forest,Burnley,1,0,7,1,3,0,30.0,70.0,0,H
+5,24,Man City,West Ham,2,0,15,1,5,0,51.7,48.3,0,H
+5,24,Fulham,Everton,0,0,8,6,3,2,30.0,70.0,0,D
+5,24,Chelsea,Man United,1,0,17,2,9,0,53.6,46.4,0,H
+5,25,Sheffield Utd,Brentford,0,0,7,7,3,2,30.0,70.0,0,D
+5,25,Bournemouth,Fulham,1,0,12,5,3,2,44.9,55.1,0,H
+5,25,Wolves,Aston Villa,0,0,20,1,11,0,43.5,56.5,0,D
+5,25,Everton,Arsenal,1,1,15,17,6,8,46.5,53.5,0,D
+5,25,Brighton,Man United,1,1,8,7,4,2,36.6,63.4,0,D
+5,25,Burnley,Tottenham,0,0,6,1,2,0,30.0,70.0,0,D
+5,25,Crystal Palace,West Ham,2,0,9,8,3,3,40.8,59.2,0,H
+5,25,Luton,Newcastle,0,1,6,11,2,4,30.0,70.0,0,A
+5,25,Man City,Liverpool,1,0,15,9,8,4,42.9,57.1,0,H
+5,25,Chelsea,Nottm Forest,3,0,16,3,6,0,63.5,36.5,0,H
+5,26,Chelsea,Luton,2,0,17,2,9,0,64.6,35.4,0,H
+5,26,West Ham,Fulham,0,0,5,3,1,0,30.0,70.0,0,D
+5,26,Crystal Palace,Nottm Forest,0,0,10,7,3,3,46.9,53.1,0,D
+5,26,Bournemouth,Aston Villa,0,1,10,14,3,5,33.7,66.3,0,A
+5,26,Liverpool,Everton,0,0,9,13,3,3,44.3,55.7,1,D
+5,26,Newcastle,Tottenham,0,0,16,6,4,2,42.4,57.6,0,D
+5,26,Burnley,Sheffield Utd,0,0,2,2,0,0,30.0,70.0,0,D
+5,26,Arsenal,Wolves,1,0,11,10,5,3,31.0,69.0,0,H
+5,26,Brentford,Man United,1,0,10,8,4,2,44.9,55.1,0,H
+5,26,Man City,Brighton,0,1,17,13,8,5,49.1,50.9,0,A
+5,27,Newcastle,Brighton,2,0,13,13,7,3,56.1,43.9,0,H
+5,27,Tottenham,Everton,1,1,10,11,3,5,32.1,67.9,0,D
+5,27,Liverpool,Bournemouth,0,1,11,4,4,1,30.0,70.0,0,A
+5,27,Burnley,Luton,0,0,5,6,2,2,32.8,67.2,0,D
+5,27,Wolves,Sheffield Utd,0,0,18,7,5,2,58.0,42.0,0,D
+5,27,Brentford,West Ham,1,0,6,4,2,1,59.8,40.2,0,H
+5,27,Fulham,Man City,0,0,1,8,0,3,30.0,70.0,0,D
+5,27,Crystal Palace,Chelsea,0,0,9,11,3,4,50.4,49.6,0,D
+5,27,Man United,Aston Villa,0,0,15,8,7,3,34.4,65.6,0,D
+5,27,Arsenal,Nottm Forest,1,0,11,8,5,2,45.7,54.3,0,H
+5,28,Everton,Crystal Palace,0,0,14,10,6,4,47.5,52.5,0,D
+5,28,Wolves,Newcastle,0,1,10,12,5,3,36.9,63.1,0,A
+5,28,West Ham,Man City,0,0,1,9,0,4,30.0,70.0,0,D
+5,28,Man United,Aston Villa,2,0,13,9,4,2,41.9,58.1,0,H
+5,28,Liverpool,Bournemouth,0,0,6,10,2,4,30.0,70.0,0,D
+5,28,Luton,Fulham,2,0,10,9,3,2,30.0,70.0,0,H
+5,28,Sheffield Utd,Arsenal,0,1,10,10,3,3,32.0,68.0,0,A
+5,28,Tottenham,Brighton,0,0,14,8,6,3,37.5,62.5,0,D
+5,28,Brentford,Burnley,3,0,16,2,8,0,51.4,48.6,0,H
+5,28,Chelsea,Nottm Forest,1,0,8,7,2,1,42.7,57.3,0,H
+5,29,Everton,Sheffield Utd,0,0,12,4,5,1,39.3,60.7,0,D
+5,29,Man City,Nottm Forest,1,0,16,6,8,1,50.0,50.0,0,H
+5,29,Brighton,Brentford,0,0,11,7,3,3,39.0,61.0,0,D
+5,29,Liverpool,West Ham,0,0,9,1,3,0,34.6,65.4,0,D
+5,29,Crystal Palace,Fulham,1,0,14,2,5,0,45.7,54.3,0,H
+5,29,Chelsea,Arsenal,1,0,16,4,5,1,55.6,44.4,1,H
+5,29,Tottenham,Wolves,1,0,10,12,4,3,35.8,64.2,0,H
+5,29,Man United,Aston Villa,0,0,12,7,5,2,41.0,59.0,0,D
+5,29,Newcastle,Luton,0,0,9,4,5,1,56.8,43.2,0,D
+5,29,Bournemouth,Burnley,2,0,14,5,5,1,43.5,56.5,0,H
+5,30,West Ham,Luton,0,0,3,5,1,1,30.0,70.0,0,D
+5,30,Newcastle,Everton,1,1,9,9,4,3,51.4,48.6,0,D
+5,30,Crystal Palace,Sheffield Utd,0,0,11,2,4,0,43.5,56.5,0,D
+5,30,Aston Villa,Brighton,0,1,14,12,5,4,34.5,65.5,0,A
+5,30,Arsenal,Wolves,0,1,17,10,8,2,30.0,70.0,0,A
+5,30,Man City,Tottenham,1,1,14,14,8,5,49.1,50.9,0,D
+5,30,Liverpool,Fulham,2,0,16,1,7,0,35.6,64.4,0,H
+5,30,Chelsea,Burnley,0,0,14,8,8,2,54.0,46.0,0,D
+5,30,Nottm Forest,Brentford,1,0,6,6,1,1,31.0,69.0,0,H
+5,30,Bournemouth,Man United,0,0,15,5,7,1,36.4,63.6,0,D
+5,31,Arsenal,Aston Villa,0,0,19,7,5,2,57.7,42.3,0,D
+5,31,Man United,Luton,0,0,6,7,2,2,54.9,45.1,0,D
+5,31,Man City,Burnley,1,0,18,3,5,1,45.9,54.1,0,H
+5,31,Fulham,West Ham,1,0,12,1,6,0,30.0,70.0,0,H
+5,31,Brentford,Bournemouth,1,0,12,6,5,2,61.5,38.5,0,H
+5,31,Crystal Palace,Tottenham,2,0,14,9,6,2,48.4,51.6,0,H
+5,31,Nottm Forest,Brighton,0,1,6,9,2,4,30.0,70.0,0,A
+5,31,Sheffield Utd,Liverpool,0,0,8,2,3,0,30.0,70.0,0,D
+5,31,Newcastle,Wolves,0,0,14,11,7,2,43.2,56.8,0,D
+5,31,Chelsea,Everton,1,1,12,10,6,3,61.0,39.0,0,D
+5,32,West Ham,Fulham,1,0,9,1,3,0,30.0,70.0,0,H
+5,32,Brighton,Wolves,1,1,13,6,5,1,42.2,57.8,0,D
+5,32,Man United,Nottm Forest,1,0,9,10,4,4,40.0,60.0,0,H
+5,32,Everton,Sheffield Utd,2,0,16,5,7,1,55.6,44.4,0,H
+5,32,Tottenham,Crystal Palace,1,0,14,6,7,2,35.2,64.8,0,H
+5,32,Newcastle,Man City,0,1,18,4,8,1,50.9,49.1,0,A
+5,32,Bournemouth,Luton,1,0,12,4,5,1,42.0,58.0,0,H
+5,32,Chelsea,Aston Villa,1,0,13,3,5,0,58.0,42.0,0,H
+5,32,Brentford,Burnley,1,0,11,6,4,2,48.2,51.8,0,H
+5,32,Arsenal,Liverpool,1,0,10,11,5,2,47.2,52.8,0,H
+5,33,Newcastle,Fulham,1,0,14,10,7,4,34.5,65.5,0,H
+5,33,Tottenham,Brentford,0,0,12,8,4,3,32.5,67.5,0,D
+5,33,Brighton,Arsenal,2,0,22,5,11,2,48.4,51.6,0,H
+5,33,Crystal Palace,Liverpool,1,0,14,6,6,2,45.7,54.3,0,H
+5,33,Bournemouth,Chelsea,0,0,13,12,6,5,46.9,53.1,0,D
+5,33,Nottm Forest,Man United,0,0,16,3,7,1,30.0,70.0,0,D
+5,33,Luton,West Ham,2,0,9,1,3,0,30.0,70.0,0,H
+5,33,Sheffield Utd,Man City,0,0,8,10,4,4,30.0,70.0,0,D
+5,33,Aston Villa,Wolves,1,0,6,12,2,3,36.8,63.2,0,H
+5,33,Burnley,Everton,0,0,12,1,4,0,30.0,70.0,0,D
+5,34,Fulham,Luton,0,0,7,2,2,0,30.0,70.0,0,D
+5,34,Bournemouth,Everton,1,0,10,9,4,3,41.6,58.4,0,H
+5,34,Brighton,Brentford,0,2,15,5,7,1,41.7,58.3,0,A
+5,34,West Ham,Aston Villa,0,0,7,9,3,3,30.0,70.0,0,D
+5,34,Burnley,Sheffield Utd,0,2,9,8,3,2,30.0,70.0,0,A
+5,34,Man City,Newcastle,0,0,8,5,4,2,40.1,59.9,0,D
+5,34,Chelsea,Tottenham,2,0,16,3,9,0,33.3,66.7,1,H
+5,34,Wolves,Nottm Forest,0,0,17,6,5,1,41.4,58.6,0,D
+5,34,Crystal Palace,Liverpool,2,0,12,6,6,2,33.1,66.9,0,H
+5,34,Arsenal,Man United,0,0,13,9,7,2,38.9,61.1,0,D
+5,35,Newcastle,Sheffield Utd,2,0,13,5,7,2,50.9,49.1,0,H
+5,35,Burnley,Fulham,1,0,5,5,2,1,30.0,70.0,0,H
+5,35,Man United,Liverpool,0,0,14,3,4,1,39.3,60.7,0,D
+5,35,Nottm Forest,Wolves,1,1,13,10,6,3,40.3,59.7,0,D
+5,35,Arsenal,West Ham,0,0,9,1,3,0,46.2,53.8,0,D
+5,35,Tottenham,Brighton,0,0,10,4,3,1,37.9,62.1,0,D
+5,35,Man City,Bournemouth,1,1,8,8,4,3,60.5,39.5,0,D
+5,35,Brentford,Aston Villa,1,0,9,9,3,3,50.9,49.1,0,H
+5,35,Everton,Crystal Palace,1,0,15,8,5,3,42.0,58.0,0,H
+5,35,Chelsea,Luton,2,0,18,12,8,4,59.7,40.3,0,H
+5,36,Nottm Forest,Man United,0,1,10,8,3,2,36.0,64.0,0,A
+5,36,Crystal Palace,Chelsea,2,0,13,10,5,3,55.2,44.8,0,H
+5,36,Wolves,Man City,1,2,14,13,4,3,46.9,53.1,0,A
+5,36,Aston Villa,Brighton,0,1,4,8,1,2,30.0,70.0,0,A
+5,36,Bournemouth,Sheffield Utd,0,0,7,2,2,0,32.8,67.2,0,D
+5,36,Newcastle,West Ham,2,0,16,4,7,1,36.7,63.3,0,H
+5,36,Burnley,Liverpool,0,0,3,4,1,1,30.0,70.0,0,D
+5,36,Fulham,Luton,1,1,7,1,2,0,30.0,70.0,0,D
+5,36,Brentford,Tottenham,1,0,10,4,5,1,51.7,48.3,0,H
+5,36,Arsenal,Everton,2,0,14,11,4,5,38.6,61.4,0,H
+5,37,Newcastle,Brentford,1,1,15,10,6,2,40.6,59.4,0,D
+5,37,West Ham,Sheffield Utd,0,1,8,3,3,1,30.0,70.0,0,A
+5,37,Crystal Palace,Everton,1,0,14,9,7,4,49.6,50.4,0,H
+5,37,Luton,Burnley,0,0,5,7,1,3,34.0,66.0,0,D
+5,37,Chelsea,Liverpool,1,0,20,4,10,1,47.0,53.0,0,H
+5,37,Tottenham,Bournemouth,1,1,20,8,10,3,34.7,65.3,0,D
+5,37,Arsenal,Brighton,0,0,9,13,3,3,40.0,60.0,0,D
+5,37,Man City,Fulham,3,0,18,1,9,0,50.3,49.7,0,H
+5,37,Aston Villa,Wolves,0,0,6,6,2,1,30.0,70.0,0,D
+5,37,Man United,Nottm Forest,0,1,6,9,3,3,51.1,48.9,0,A
+5,38,Aston Villa,Liverpool,1,1,10,11,5,2,30.0,70.0,0,D
+5,38,Man City,Arsenal,1,1,14,8,7,2,39.3,60.7,0,D
+5,38,Chelsea,Crystal Palace,2,0,19,11,9,4,51.7,48.3,0,H
+5,38,Fulham,Burnley,0,0,11,3,3,0,30.0,70.0,0,D
+5,38,Brentford,Brighton,0,0,16,1,6,0,41.7,58.3,0,D
+5,38,Everton,Newcastle,0,0,20,6,7,2,42.5,57.5,0,D
+5,38,Tottenham,Sheffield Utd,2,0,15,5,7,2,40.3,59.7,0,H
+5,38,Luton,Man United,1,0,9,8,4,3,34.1,65.9,0,H
+5,38,Bournemouth,Wolves,0,0,18,10,7,4,37.4,62.6,0,D
+5,38,Nottm Forest,West Ham,2,0,8,3,4,0,40.7,59.3,0,H
