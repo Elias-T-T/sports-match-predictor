@@ -6,21 +6,20 @@
 #   python main.py --predict # inference only (requires saved models)
 # =============================================================================
 
+from config import MODELS_TO_RUN
+from src.predictor import Predictor
+from src.evaluator import (evaluate_model,
+                           compare_models,
+                           plot_feature_importance)
+from src.trainer import Trainer
+from src.preprocessor import Preprocessor
+from src.data_loader import generate_dataset, load_raw
 import argparse
 import sys
 import os
 
 # ── Make src imports work from project root ───────────────────────────────────
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-
-from src.data_loader  import generate_dataset, load_raw
-from src.preprocessor import Preprocessor
-from src.trainer      import Trainer
-from src.evaluator    import (evaluate_model,
-                               compare_models,
-                               plot_feature_importance)
-from src.predictor    import Predictor
-from config           import MODELS_TO_RUN
 
 
 # =============================================================================
@@ -53,7 +52,7 @@ def run_pipeline():
 
     # ── Stage 3: Training ──────────────────────────────────────────────────
     print("\n[3/5] MODEL TRAINING & HYPERPARAMETER TUNING")
-    trainer      = Trainer()
+    trainer = Trainer()
     train_summary = trainer.train_all(
         X_train, y_train, X_val, y_val)
 
@@ -62,7 +61,7 @@ def run_pipeline():
     test_results = {}
 
     for name in MODELS_TO_RUN:
-        model  = trainer.trained_models[name]
+        model = trainer.trained_models[name]
         result = evaluate_model(
             model, X_test, y_test,
             encoder=preprocessor.encoder,
@@ -79,7 +78,7 @@ def run_pipeline():
 
     # ── Summary ───────────────────────────────────────────────────────────
     best_name = trainer.best_model_name
-    best_acc  = test_results[best_name]["accuracy"]
+    best_acc = test_results[best_name]["accuracy"]
     print("\n" + "=" * 58)
     print("  ✅  PIPELINE COMPLETE")
     print("=" * 58)
@@ -100,22 +99,22 @@ def demo_prediction():
 
     match_features = {
         # Home team (Man City — strong)
-        "home_form"                : 2.8,
-        "home_goals_scored_avg"    : 2.6,
-        "home_goals_conceded_avg"  : 0.7,
-        "home_shots_avg"           : 18.4,
-        "home_shots_on_target_avg" : 7.2,
-        "home_possession_avg"      : 63.5,
+        "home_form": 2.8,
+        "home_goals_scored_avg": 2.6,
+        "home_goals_conceded_avg": 0.7,
+        "home_shots_avg": 18.4,
+        "home_shots_on_target_avg": 7.2,
+        "home_possession_avg": 63.5,
         # Away team (Burnley — poor)
-        "away_form"                : 0.8,
-        "away_goals_scored_avg"    : 0.9,
-        "away_goals_conceded_avg"  : 2.1,
-        "away_shots_avg"           : 8.3,
-        "away_shots_on_target_avg" : 2.7,
-        "away_possession_avg"      : 36.5,
+        "away_form": 0.8,
+        "away_goals_scored_avg": 0.9,
+        "away_goals_conceded_avg": 2.1,
+        "away_shots_avg": 8.3,
+        "away_shots_on_target_avg": 2.7,
+        "away_possession_avg": 36.5,
         # Match context
-        "matchweek"                : 22,
-        "is_derby"                 : 0,
+        "matchweek": 22,
+        "is_derby": 0,
     }
 
     result = predictor.predict_match(match_features)
@@ -150,3 +149,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+# next time i will add the data about the teams and the players and the coaches and the stadiums and the fans and the sponsors and the media and the history and the culture and the rivalries and the controversies and the scandals and the legends and the records and the trophies and the awards and the statistics and the analytics and the predictions and the betting odds and the fantasy football and the video games and the merchandise and the social media and the memes and the jokes and the gifs and the stickers and the emojis and the fan art and the fan fiction and the fan theories and the fan clubs and the fan events and the fan merchandise and the fan experiences
